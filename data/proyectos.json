@@ -1,5 +1,16 @@
 [
   {
+    "proyecto_ley": "01059-2026-2031-CD",
+    "ply_num": 1059,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA EL CÓDIGO PROCESAL DE TRABAJO",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-04T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Multipartidario"
+  },
+  {
     "proyecto_ley": "01058-2026-2031-CD",
     "ply_num": 1058,
     "periodo": 2026,
@@ -1380,7 +1391,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA DE LA PEQUEÑA MINERÍA, MINERÍA ARTESANAL Y MINERÍA ANCESTRAL.",
-    "estado": "CON DICTAMEN",
+    "estado": "APROBADO",
     "fecha_presentacion": "2026-11-24T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -1424,7 +1435,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA DE LA PEQUEÑA MINERÍA, MINERÍA ARTESANAL Y MINERÍA ANCESTRAL CON RESPETO A LOS DERECHOS HUMANOS Y RESPONSABILIDAD AMBIENTAL.",
-    "estado": "CON DICTAMEN",
+    "estado": "APROBADO",
     "fecha_presentacion": "2026-11-24T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Ahora Nación"
@@ -4955,7 +4966,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL.",
-    "estado": "CON DICTAMEN",
+    "estado": "APROBADO",
     "fecha_presentacion": "2026-10-19T00:00:00.000-05:00",
     "proponente": "PODER EJECUTIVO",
     "bancada": ""
@@ -5791,7 +5802,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA UNA BONIFICACIÓN EN LOS CONCURSOS PÚBLICOS DE MÉRITOS A FAVOR DE LOS BOMBEROS ACTIVOS DEL CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERÚ.",
-    "estado": "EN COMISIÓN",
+    "estado": "CON DICTAMEN",
     "fecha_presentacion": "2026-10-06T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido Cívico Obras"
@@ -5923,7 +5934,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA DE PROMOCIÓN, FORMALIZACIÓN Y DESARROLLO INTEGRAL DE LA PEQUEÑA MINERÍA Y LA MINERÍA ARTESANAL.",
-    "estado": "CON DICTAMEN",
+    "estado": "APROBADO",
     "fecha_presentacion": "2026-10-06T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido Cívico Obras"
