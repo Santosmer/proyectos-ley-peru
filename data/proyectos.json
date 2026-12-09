@@ -1,5 +1,71 @@
 [
   {
+    "proyecto_ley": "01076-2026-2031-CD",
+    "ply_num": 1076,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA PROHIBICIÓN DE IMPORTACIÓN DE MERCANCÍAS PRODUCIDAS TOTAL O PARCIALMENTE MEDIANTE TRABAJO FORZOSO.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-09T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Fuerza Popular"
+  },
+  {
+    "proyecto_ley": "01075-2026-2031-CD",
+    "ply_num": 1075,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA EL FINANCIAMIENTO DE LA VIGILANCIA ELECTRÓNICA PERSONAL Y FORTALECE LA SANCIÓN POR LA MANIPULACIÓN DELIBERADA DE LOS GRILLETES ELECTRÓNICOS",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-09T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01074-2026-2031-CD",
+    "ply_num": 1074,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE CONSAGRA EL DERECHO AL CUIDADO.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-09T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido del Buen Gobierno"
+  },
+  {
+    "proyecto_ley": "01073-2026-2031-CD",
+    "ply_num": 1073,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE UN RÉGIMEN EXTRAORDINARIO, EXCEPCIONAL Y PROGRESIVO DE INCORPORACIÓN DE LOS TRABAJADORES CONTRATADOS BAJO EL RÉGIMEN DEL DECRETO LEGISLATIVO 1057 AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 276, MEDIANTE LA COBERTURA DE PLAZAS VACANTES POR CESE POR LÍMITE DE EDAD Y FALLECIMIENTO EN LAS ENTIDADES DE LA ADMINISTRACIÓN PÚBLICA.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-09T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Juntos por el Perú"
+  },
+  {
+    "proyecto_ley": "01072-2026-2031-CD",
+    "ply_num": 1072,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL APORTE DE LOS USUARIOS DEL SERVICIO PÚBLICO DE ELECTRICIDAD PARA EL FORTALECIMIENTO DEL CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERÚ.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-09T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido del Buen Gobierno"
+  },
+  {
+    "proyecto_ley": "01071-2026-2031-CD",
+    "ply_num": 1071,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICION LEGISLATIVA QUE DEROGA LA LEY 32293, RESTITUYE LA VIGENCIA DEL LITERAL B) DEL ARTÍCULO 2 DE LA LEY 24657 Y ESTABLECE GARANTÍAS PARA LA PROTECCIÓN DE LA PROPIEDAD, INTEGRIDAD TERRITORIAL Y AUTONOMÍA DE LAS COMUNIDADES CAMPESINAS",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-09T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Juntos por el Perú"
+  },
+  {
     "proyecto_ley": "01070-2026-2031-CD",
     "ply_num": 1070,
     "periodo": 2026,
@@ -82,7 +148,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL ARTÍCULO 481-A AL CÓDIGO CIVIL PARA ESTABLECER LA PENSIÓN ALIMENTARIA MÍNIMA DE LAS NINAS, NIÑOS Y ADOLESCENTES.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-07T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido del Buen Gobierno"
@@ -93,7 +159,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN Y EL BIENESTAR ANIMAL MEDIANTE LA INCORPORACIÓN DEL LITERAL D) AL ARTÍCULO 25 DE LA LEY 30407, A FIN DE PROHIBIR EL USO DE ANIMALES EN PRUEBAS PARA PRODUCTOS COSMÉTICOS.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-07T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido del Buen Gobierno"
@@ -104,7 +170,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA CONCILIACIÓN DE LA VIDA LABORAL Y FAMILIAR MEDIANTE MEDIDAS DE FLEXIBILIDAD PARA LA PARTICIPACIÓN EN EL PROCESO EDUCATIVO DE NIÑAS, NIÑOS Y ADOLESCENTES.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-07T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -115,7 +181,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 32159 PARA FORTALECER LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES FRENTE A LOS PRODUCTOS DE TABACO, NICOTINA Y DISPOSITIVOS ELECTRÓNICOS DE VAPEO.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-07T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido del Buen Gobierno"
@@ -126,7 +192,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA EL CÓDIGO PROCESAL DE TRABAJO",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-04T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Multipartidario"
@@ -1710,7 +1776,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE OPTIMIZA EL SISTEMA DE VIDEOVIGILANCIA INTEGRADA, INTEROPERABILIDAD TECNOLÓGICA Y ARTICULACIÓN OPERATIVA POLICIAL CON LOS GOBIERNOS REGIONALES Y LOCALES PARA LA SEGURIDAD CIUDADANA",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-11-23T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido Cívico Obras"
@@ -2711,7 +2777,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA CAPACIDAD DE RESPUESTA Y DE REHABILITACIÓN DE LOS GOBIERNOS REGIONALES Y LOCALES ANTE EL FENÓMENO EL NIÑO.",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-11-11T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -3074,7 +3140,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE DISPONE LA APLICACIÓN DE LA CLÁUSULA DE EXCEPCIÓN A LAS REGLAS MACROFISCALES DEL SECTOR PÚBLICO NO FINANCIERO Y  DISPONE SU RETORNO GRADUAL",
-    "estado": "EN AGENDA DEL PLENO",
+    "estado": "APROBADO",
     "fecha_presentacion": "2026-11-09T00:00:00.000-05:00",
     "proponente": "PODER EJECUTIVO",
     "bancada": ""
@@ -3173,7 +3239,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE OPTIMIZA EL MONITOREO Y LA VIDEOVIGILANCIA A CARGO DE LOS GOBIERNOS REGIONALES Y GOBIERNOS LOCALES PARA LA PREVENCIÓN DEL DELITO Y LA SEGURIDAD CIUDADANA.",
-    "estado": "EN COMISIÓN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-11-06T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -4823,7 +4889,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 3 DE LA LEY N.° 30580 PARA GARANTIZAR LA CONTINUIDAD DE LA CADENA LOGÍSTICA Y FACILITAR LA PARTICIPACIÓN DE EMBARCACIONES NACIONALES Y EXTRANJERAS ANTE SITUACIONES DE EMERGENCIA.",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-10-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -5813,7 +5879,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL NOMBRE DEL PAPA LEÓN XIV A LA DENOMINACIÓN DE LA UNIVERSIDAD NACIONAL AUTÓNOMA DE CHICLAYO",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-10-07T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -5923,7 +5989,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA UNA BONIFICACIÓN EN LOS CONCURSOS PÚBLICOS DE MÉRITOS A FAVOR DE LOS BOMBEROS ACTIVOS DEL CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERÚ.",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-10-06T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido Cívico Obras"
@@ -6110,7 +6176,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA EL DERECHO DE ACCESO A LA INFORMACIÓN DEL TACÓGRAFO DIGITAL Y SISTEMAS DE VIDEOVIGILANCIA VEHICULAR COMO MECANISMO DE PROTECCIÓN AL USUARIO DE TRANSPORTE TERRESTRE.",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-10-06T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido Cívico Obras"
@@ -6275,7 +6341,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN, CONSERVACIÓN DE FUENTES DE AGUA, GLACIARES Y ECOSISTEMAS DE MONTAÑA",
-    "estado": "EN COMISIÓN",
+    "estado": "CON DICTAMEN",
     "fecha_presentacion": "2026-10-02T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Ahora Nación"
@@ -6858,7 +6924,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN PENAL DE NIÑOS Y ADOLESCENTES FRENTE AL USO MALICIOSO DE SISTEMAS BASADOS EN INTELIGENCIA ARTIFICIAL Y REGULA EL RETIRO URGENTE DE CONTENIDO DIGITAL LESIVO",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-09-28T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -6935,7 +7001,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 32461, A FIN DE CAMBIAR LA DENOMINACIÓN DE LA UNIVERSIDAD NACIONAL AUTÓNOMA DE CHICLAYO POR LA DE UNIVERSIDAD NACIONAL LEÓN XIV DE CHICLAYO.",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-09-28T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -7155,7 +7221,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA Y LA MERITOCRACIA PARA PREVENIR LA CORRUPCIÓN EN LOS PROCESOS DE ADMISIÓN INICIAL A LAS ESCUELAS DE FORMACIÓN PROFESIONAL DE LA PNP.",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-09-22T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -7232,7 +7298,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY Nº 28044, LEY GENERAL DE EDUCACIÓN, PARA GARANTIZAR LA CONTINUIDAD Y NIVELACIÓN EDUCATIVA DE NIÑAS, NIÑOS Y ADOLESCENTES EN SITUACIÓN DE EXTRAEDAD O ATRASO ESCOLAR.",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-09-22T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido del Buen Gobierno"
@@ -9454,7 +9520,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA DE RESPUESTA INMEDIATA FRENTE AL DELITO Y LAS EMERGENCIAS CON VIDEOVIGILANCIA PRIVADA Y APOYO AÉREO.",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-09-14T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -9564,7 +9630,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE EL ACCESO A LAS PRESTACIONES DE SALUD MEDIANTE LA ATENCIÓN DOMICILIARIA DE LAS PERSONAS CON DISCAPACIDAD SEVERA.",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-09-11T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -9685,7 +9751,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1158 Y FORTALECE LA SUPERVISIÓN INOPINADA Y BASADA EN RIESGO DE LOS SERVICIOS DE SALUD, CON ÉNFASIS EN LA PROTECCIÓN DE POBLACIONES EN SITUACIÓN DE VULNERABILIDAD Y LA PREVENCIÓN DE RIESGOS EN SALUD MATERNA.",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-09-10T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -9894,7 +9960,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA Y MERITOCRACIA EN LOS PROCESOS DE ADMISIÓN DE LAS ESCUELAS DE EDUCACIÓN SUPERIOR TÉCNICO PROFESIONAL DE LA POLICÍA NACIONAL DEL PERÚ.",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-09-09T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Ahora Nación"
@@ -10092,7 +10158,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LOS SERVICIOS DE ATENCIÓN CONSULAR A LOS PERUANOS EN EL EXTERIOR MEDIANTE EL CENTRO DE RESPUESTA RÁPIDA (CRR)",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-09-07T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -10301,7 +10367,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LOS CENTROS DE VIDEOVIGILANCIA DE LOS GOBIERNOS REGIONALES, MUNICIPALIDADES PROVINCIALES Y MUNICIPALIDADES DISTRITALES, CON MIEMBROS DE LA POLICIA NACIONAL DEL PERÚ.",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-09-04T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -10554,7 +10620,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 34 DEL CÓDIGO PENAL PARA AMPLIAR LA PRESTACIÓN DE SERVICIOS A LA COMUNIDAD EN PROGRAMAS PÚBLICOS DE INTERÉS NACIONAL.",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-09-01T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido del Buen Gobierno"
@@ -10686,7 +10752,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE EL SISTEMA NACIONAL DE SEGURIDAD CIUDADANA MEDIANTE LA CREACIÓN DE LA RED NACIONAL INTEGRADA DE VIDEOVIGILANCIA Y RESPUESTA INMEDIATA.",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-08-31T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -10763,7 +10829,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 28044, LEY GENERAL DE EDUCACIÓN, PARA GARANTIZAR LA CONTINUIDAD EDUCATIVA DE NIÑAS, NIÑOS Y ADOLESCENTES EN SITUACIÓN DE EXTRAEDAD Y ATRASO ESCOLAR",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-08-26T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Ahora Nación"
@@ -10840,7 +10906,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FACILITA Y GARANTIZA EL ACCESO A SERVICIOS DE PROTECCIÓN SOCIAL Y RESIDENCIA A LOS PERUANOS MIGRANTES RETORNADO",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-08-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -11280,7 +11346,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1153, DECRETO LEGISLATIVO QUE REGULA LA POLÍTICA INTEGRAL DE COMPENSACIONES Y ENTREGAS ECONÓMICAS DEL PERSONAL DE LA SALUD AL SERVICIO DEL ESTADO, PARA INCORPORAR A PROFESIONALES EN FORMACIÓN ESPECIALIZADA MEDIANTE RESIDENTADO.",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-08-17T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -11709,7 +11775,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA PREVENIR Y SANCIONAR LA VIOLENCIA SEXUAL DIGITAL MEDIANTE INTELIGENCIA ARTIFICIAL",
-    "estado": "CON DICTAMEN",
+    "estado": "EN AGENDA DEL PLENO",
     "fecha_presentacion": "2026-08-05T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Ahora Nación"
