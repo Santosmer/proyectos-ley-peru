@@ -1,5 +1,60 @@
 [
   {
+    "proyecto_ley": "01081-2026-2031-CD",
+    "ply_num": 1081,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29719, LEY QUE PROMUEVE LA CONVIVENCIA SIN VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS, PARA GARANTIZAR LA INCLUSIÓN DE ESCOLARES CON CONDICIONES DEL NEURODESARROLLO",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-09T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Fuerza Popular"
+  },
+  {
+    "proyecto_ley": "01080-2026-2031-CD",
+    "ply_num": 1080,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE FORTALECE EL DESEMPEÑO DE LOS MAGISTRADOS DEL TRIBUNAL CONSTITUCIONAL Y ESTABLECE UN PROCESO DE RATIFICACIÓN.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-09T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Juntos por el Perú"
+  },
+  {
+    "proyecto_ley": "01079-2026-2031-CD",
+    "ply_num": 1079,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1218 Y LA LEY 30120 PARA FORTALECER LA PRESERVACIÓN Y TRAZABILIDAD DE LAS GRABACIONES DE VIDEOVIGILANCIA EN LA INVESTIGACIÓN DE DELITOS Y FALTAS",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-09T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Fuerza Popular"
+  },
+  {
+    "proyecto_ley": "01078-2026-2031-CD",
+    "ply_num": 1078,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1059, LEY GENERAL DE SANIDAD AGRARIA, PARA FORTALECER LAS COMPETENCIAS DEL SENASA EN LA IMPORTACIÓN Y CONTROL DE PLAGUICIDAS DE USO AGRÍCOLA Y GARANTIZAR LA PROTECCIÓN DE LAS ABEJAS Y DEMÁS INSECTOS POLINIZADORES.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-09T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Juntos por el Perú"
+  },
+  {
+    "proyecto_ley": "01077-2026-2031-CD",
+    "ply_num": 1077,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL INGRESO LIBRE, PROGRESIVO Y EQUITATIVO A LAS UNIVERSIDADES DEL PERÚ Y MODIFICA LA LEY 30220, LEY UNIVERSITARIA.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-09T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Juntos por el Perú"
+  },
+  {
     "proyecto_ley": "01076-2026-2031-CD",
     "ply_num": 1076,
     "periodo": 2026,
@@ -3030,7 +3085,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY DEL IMPUESTO A LA RENTA",
-    "estado": "EN AGENDA DEL PLENO",
+    "estado": "APROBADO",
     "fecha_presentacion": "2026-11-09T00:00:00.000-05:00",
     "proponente": "PODER EJECUTIVO",
     "bancada": ""
@@ -3140,7 +3195,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE DISPONE LA APLICACIÓN DE LA CLÁUSULA DE EXCEPCIÓN A LAS REGLAS MACROFISCALES DEL SECTOR PÚBLICO NO FINANCIERO Y  DISPONE SU RETORNO GRADUAL",
-    "estado": "APROBADO",
+    "estado": "Expediente de propuesta legislativa remitida al senado de la república",
     "fecha_presentacion": "2026-11-09T00:00:00.000-05:00",
     "proponente": "PODER EJECUTIVO",
     "bancada": ""
@@ -4328,7 +4383,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA PARA LA PREVENCIÓN Y GESTIÓN DE INCENDIOS FORESTALES EN EL PERÚ.\nACTUALIZACIÓN DE CONFORMIDAD CON EL ACUERDO DE JUNTA DE PORTAVOCES 031-2026-2027/JUNTA CÁMARA DE DIPUTADOS ADOPTADO EN SESIÓN DEL 8 DE SETIEMBRE DE 2026 - (ANTES PL 08968/2024-CR, AUTOR: ALEGRÍA GARCIA).  SOLICITUD GP FUERZA POPULAR",
-    "estado": "APROBADO",
+    "estado": "Expediente de propuesta legislativa remitida al senado de la república",
     "fecha_presentacion": "2026-10-27T00:00:00.000-05:00",
     "proponente": "CÁMARA DE DIPUTADOS - ACTUALIZACIÓN",
     "bancada": ""
@@ -4372,7 +4427,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 200 DEL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA ESTABLECER AGRAVANTES ESPECÍFICAS EN EL DELITO DE EXTORSIÓN VINCULADO AL SERVICIO DE TRANSPORTE PÚBLICO DE PASAJEROS.",
-    "estado": "APROBADO",
+    "estado": "Expediente de propuesta legislativa remitida al senado de la república",
     "fecha_presentacion": "2026-10-27T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido del Buen Gobierno"
@@ -7221,7 +7276,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA Y LA MERITOCRACIA PARA PREVENIR LA CORRUPCIÓN EN LOS PROCESOS DE ADMISIÓN INICIAL A LAS ESCUELAS DE FORMACIÓN PROFESIONAL DE LA PNP.",
-    "estado": "EN AGENDA DEL PLENO",
+    "estado": "APROBADO",
     "fecha_presentacion": "2026-09-22T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -7276,7 +7331,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA ATENCIÓN DE EMERGENCIAS Y DEL FENÓMENO EL NIÑO MEDIANTE OBRAS POR IMPUESTOS, SERVICIOS POR IMPUESTOS Y OTROS MECANISMOS DE INVERSIÓN Y EJECUCIÓN DE MANERA OPORTUNA.",
-    "estado": "EN COMISIÓN",
+    "estado": "CON DICTAMEN",
     "fecha_presentacion": "2026-09-22T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -9498,7 +9553,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA COMPRA DEL ESTADO DE PRODUCTOS HIDROBIOLÓGICOS A PESCADORES ARTESANALES.\nACTUALIZACIÓN DE CONFORMIDAD CON LA SEGUNDA DISPOSICIÓN COMPLEMENTARIA TRANSITORIA DEL REGLAMENTO DEL CONGRESO - (ANTES PL 00015/2021-CR - CONGRESO)",
-    "estado": "EN AGENDA DEL PLENO",
+    "estado": "APROBADO",
     "fecha_presentacion": "2026-09-14T00:00:00.000-05:00",
     "proponente": "PODER EJECUTIVO",
     "bancada": ""
@@ -9960,7 +10015,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA Y MERITOCRACIA EN LOS PROCESOS DE ADMISIÓN DE LAS ESCUELAS DE EDUCACIÓN SUPERIOR TÉCNICO PROFESIONAL DE LA POLICÍA NACIONAL DEL PERÚ.",
-    "estado": "EN AGENDA DEL PLENO",
+    "estado": "APROBADO",
     "fecha_presentacion": "2026-09-09T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Ahora Nación"
@@ -10719,7 +10774,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE IMPULSA LA PREVENCIÓN Y RIESGO DE DESASTRES MEDIANTE LA EJECUCIÓN DE OBRAS POR IMPUESTOS DURANTE ESTADOS DE EMERGENCIA.",
-    "estado": "EN COMISIÓN",
+    "estado": "CON DICTAMEN",
     "fecha_presentacion": "2026-08-31T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -10994,7 +11049,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE EL TRABAJO AMBULANTE Y ESTABLECE EL MARCO LEGAL PARA EL EJERCICIO DEL COMERCIO AMBULATORIO",
-    "estado": "EN AGENDA DEL PLENO",
+    "estado": "APROBADO",
     "fecha_presentacion": "2026-08-20T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -11335,7 +11390,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA ARTÍCULOS DEL CÓDIGO PENAL, SANCIONANDO CON CADENA PERPETUA LOS TIPOS PENALES DE SICARIATO (ART. 108-C y 108-D); VIOLACIÓN SEXUAL (ART. 171, 172 Y 174) CON CIRCUNSTANCIAS AGRAVANTES; EXTORSIÓN (ART. 200 NUMERAL 200.9) INCORPORANDO EL LITERAL F; Y CORRUPCIÓN DE FUNCIONARIOS –COLUSIÓN AGRAVADA (ART. 384) CUYAS CONDUCTAS CONSTITUYAN CIRCUNSTANCIAS AGRAVADAS.",
-    "estado": "APROBADO",
+    "estado": "Expediente de propuesta legislativa remitida al senado de la república",
     "fecha_presentacion": "2026-08-18T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -11511,7 +11566,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 63 DE LA LEY N.º 27972, LEY ORGÁNICA DE MUNICIPALIDADES",
-    "estado": "EN AGENDA DEL PLENO",
+    "estado": "APROBADO",
     "fecha_presentacion": "2026-08-13T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Ahora Nación"
