@@ -1,5 +1,258 @@
 [
   {
+    "proyecto_ley": "01104-2026-2031-CD",
+    "ply_num": 1104,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA LA UNIVERSIDAD NACIONAL DE NACIONES ORIGINARIAS MACHUPICCHU (UNOMA).",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Juntos por el Perú"
+  },
+  {
+    "proyecto_ley": "01103-2026-2031-CD",
+    "ply_num": 1103,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA COMPRA DE VEHÍCULOS ELÉCTRICOS E HÍBRIDOS ENCHUFABLES COMO ALTERNATIVA AL ALTO COSTO DE LOS COMBUSTIBLES Y EN APOYO A LOS TAXISTAS, TRANSPORTISTAS Y CIUDADANOS.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Juntos por el Perú"
+  },
+  {
+    "proyecto_ley": "01102-2026-2031-CD",
+    "ply_num": 1102,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA EVALUACIÓN PSICOLÓGICA PREVENTIVA ANUAL DE LOS DOCENTES PARA EL FORTALECIMIENTO DEL BIENESTAR SOCIOEMOCIONAL Y LA CONVIVENCIA ESCOLAR.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01101-2026-2031-CD",
+    "ply_num": 1101,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO, CON LA FINALIDAD DE FACILITAR LA INVESTIGACIÓN DE DELITOS COMETIDOS POR ORGANIZACIONES CRIMINALES.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Ahora Nación"
+  },
+  {
+    "proyecto_ley": "01100-2026-2031-CD",
+    "ply_num": 1100,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FACILITA LA REACTIVACIÓN DE OBRAS PÚBLICAS PARALIZADAS MEDIANTE OBRAS POR IMPUESTOS Y LA INTERVENCIÓN SECTORIAL.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01099-2026-2031-CD",
+    "ply_num": 1099,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL LITERAL D), DEL NUMERAL 2, DEL ARTÍCULO 46 Y EL ARTÍCULO 323 DEL CÓDIGO PENAL, EN MATERIA DE CIRCUNSTANCIAS AGRAVANTES Y DELITO DE DISCRIMINACIÓN E INCITACIÓN A LA DISCRIMINACIÓN.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01098-2026-2031-CD",
+    "ply_num": 1098,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 303-A DEL CÓDIGO PENAL PARA FORTALECER LA LUCHA CONTRA EL TRÁFICO ILÍCITO DE MIGRANTES.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01097-2026-2031-CD",
+    "ply_num": 1097,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LOS ARTÍCULOS 170, 171, 172, 174 Y 177 DEL CÓDIGO PENAL, PARA FORTALECER LA PROTECCIÓN PENAL DE LAS PERSONAS EN ESPECIAL SITUACIÓN DE VULNERABILIDAD FRENTE A LOS DELITOS DE VIOLACIÓN SEXUAL.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01096-2026-2031-CD",
+    "ply_num": 1096,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL CANON SOLAR EN LA LEY 27506, LEY DE CANON, PARA ASEGURAR LA PARTICIPACIÓN DE LOS GOBIERNOS REGIONALES Y LOCALES EN LOS INGRESOS Y RENTAS QUE GENERA LA PRODUCCIÓN DE ENERGÍA ELÉCTRICA CON EL RECURSO SOLAR.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Juntos por el Perú"
+  },
+  {
+    "proyecto_ley": "01095-2026-2031-CD",
+    "ply_num": 1095,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE EL SISTEMA DE INSPECCIÓN DEL TRABAJO Y LAS COMPETENCIAS DE LA SUPERINTENDENCIA NACIONAL DE FISCALIZACIÓN LABORAL - SUNAFIL, CON UN ENFOQUE PREVENTIVO, FOCALIZADO Y BASADO EN RESULTADOS ",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "PODER EJECUTIVO",
+    "bancada": ""
+  },
+  {
+    "proyecto_ley": "01094-2026-2031-CD",
+    "ply_num": 1094,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 26917, LEY DE SUPERVISIÓN DE LA INVERSIÓN PRIVADA EN INFRAESTRUCTURA DE TRANSPORTE DE USO PÚBLICO Y PROMOCIÓN DE LOS SERVICIOS DE TRANSPORTE AÉREO, PARA FORTALECER LA PROTECCIÓN DE LOS USUARIOS MEDIANTE EL PRINCIPIO DE INOPONIBILIDAD.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Fuerza Popular"
+  },
+  {
+    "proyecto_ley": "01093-2026-2031-CD",
+    "ply_num": 1093,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA UN PÁRRAFO AL ARTÍCULO 85 Y MODIFICA EL ARTÍCULO 96 DE LA LEY 30220, LEY UNIVERSITARIA, PARA ESTABLECER LA REMUNERACIÓN MÍNIMA DE LOS DOCENTES DE UNIVERSIDADES PRIVADAS A DEDICACIÓN EXCLUSIVA Y A TIEMPO COMPLETO Y SU APLICACIÓN PROPORCIONAL A LOS DOCENTES A TIEMPO PARCIAL.\n",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Juntos por el Perú"
+  },
+  {
+    "proyecto_ley": "01092-2026-2031-CD",
+    "ply_num": 1092,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 28970, LEY QUE CREA EL REGISTRO DE DEUDORES ALIMENTARIOS MOROSOS, PARA FORTALECER LOS EFECTOS DE LA INSCRIPCIÓN Y AGILIZAR SU CANCELACIÓN.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Juntos por el Perú"
+  },
+  {
+    "proyecto_ley": "01091-2026-2031-CD",
+    "ply_num": 1091,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN DE RESOLUCIÓN LEGISLATIVA DE LA CÁMARA DE DIPUTADOS CON LA QUE SE IMPONE AL DIPUTADO JULIAN LUIS PÉREZ MALLQUI LA SANCIÓN DE SUSPENSIÓN EN EL EJERCICIO DEL CARGO Y DESCUENTO DE SUS HABERES POR CIENTO VEINTE DÍAS DE LEGISLATURA",
+    "estado": "EN RECONSIDERACIÓN",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido Cívico Obras"
+  },
+  {
+    "proyecto_ley": "01090-2026-2031-CD",
+    "ply_num": 1090,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA EL EJERCICIO PROFESIONAL DEL GEÓGRAFO Y FORTALECE EL COLEGIO DE GEÓGRAFOS DEL PERÚ.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido Cívico Obras"
+  },
+  {
+    "proyecto_ley": "01089-2026-2031-CD",
+    "ply_num": 1089,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE EL CONTROL, LA TRAZABILIDAD Y LA RESPONSABILIDAD EN EL USO DE EXPLOSIVOS Y MATERIALES RELACIONADOS DE USO CIVIL PARA PREVENIR SU DESVÍO HACIA ACTIVIDADES ILÍCITAS.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01088-2026-2031-CD",
+    "ply_num": 1088,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE PROHÍBE LA PRIVATIZACIÓN DEL AGUA.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Juntos por el Perú"
+  },
+  {
+    "proyecto_ley": "01087-2026-2031-CD",
+    "ply_num": 1087,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA Y FORTALECE LA LEY 30490, LEY DE LA PERSONA ADULTA MAYOR, PARA ESTABLECER LA CUOTA DE PARTICIPACIÓN COMERCIAL PREFERENTE EN ESPACIOS MUNICIPALES Y EL PROTOCOLO DE ALERTA TEMPRANA Y PROTECCIÓN SOCIAL CONTRA EL DESAMPARO.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Fuerza Popular"
+  },
+  {
+    "proyecto_ley": "01086-2026-2031-CD",
+    "ply_num": 1086,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA REGULAR LA FIGURA DE LA SUSPENSIÓN EN EL CARGO, CON EL OBJETIVO DE GARANTIZAR LA CONTINUIDAD DE LOS SERVICIOS OTORGADOS POR LAS COMUNAS EDILES.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido del Buen Gobierno"
+  },
+  {
+    "proyecto_ley": "01085-2026-2031-CD",
+    "ply_num": 1085,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE EL CARÁCTER LABORAL DE LOS SERVICIOS DE SEGURIDAD Y VIGILANCIA PRESTADOS POR EL PERSONAL DE ESVICSAC Y ESTABLECE SU INCORPORACIÓN EXCEPCIONAL A ESSALUD BAJO EL RÉGIMEN DEL DECRETO LEGISLATIVO 728.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido Cívico Obras"
+  },
+  {
+    "proyecto_ley": "01084-2026-2031-CD",
+    "ply_num": 1084,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 728, LEY DE FOMENTO DEL EMPLEO, PARA INCORPORAR COMO CAUSAL DE DESPIDO NULO LA DISCRIMINACIÓN POR RESPONSABILIDADES DE CUIDADO PERMANENTE DE PERSONAS CON DISCAPACIDAD SEVERA O INCAPACIDAD TOTAL Y PERMANENTE PARA EL TRABAJO.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido Cívico Obras"
+  },
+  {
+    "proyecto_ley": "01083-2026-2031-CD",
+    "ply_num": 1083,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE ARTICULA Y FORTALECE LAS RUTAS PRODUCTIVO-TURÍSTICAS EN EL DEPARTAMENTO DE SAN MARTÍN PARA PROMOVER EL DESARROLLO ECONÓMICO TERRITORIAL.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Juntos por el Perú"
+  },
+  {
+    "proyecto_ley": "01082-2026-2031-CD",
+    "ply_num": 1082,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 32712, LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD MARÍTIMA NACIONAL CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA, PARA INCORPORAR AL EJÉRCITO DEL PERÚ EXCLUSIVAMENTE EN MATERIA DE GESTIÓN DEL RIESGO DE DESASTRES, EN TODO EL TERRITORIO NACIONAL, Y AMPLIAR A DICHA MATERIA LA COLABORACIÓN CON LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD MARÍTIMA NACIONAL",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-10T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Fuerza Popular"
+  },
+  {
     "proyecto_ley": "01081-2026-2031-CD",
     "ply_num": 1081,
     "periodo": 2026,
@@ -114,7 +367,7 @@
     "ply_num": 1071,
     "periodo": 2026,
     "camara": "D",
-    "titulo": "PROPOSICION LEGISLATIVA QUE DEROGA LA LEY 32293, RESTITUYE LA VIGENCIA DEL LITERAL B) DEL ARTÍCULO 2 DE LA LEY 24657 Y ESTABLECE GARANTÍAS PARA LA PROTECCIÓN DE LA PROPIEDAD, INTEGRIDAD TERRITORIAL Y AUTONOMÍA DE LAS COMUNIDADES CAMPESINAS",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE DEROGA LA LEY 32293, RESTITUYE LA VIGENCIA DEL LITERAL B) DEL ARTÍCULO 2 DE LA LEY 24657 Y ESTABLECE GARANTÍAS PARA LA PROTECCIÓN DE LA PROPIEDAD, INTEGRIDAD TERRITORIAL Y AUTONOMÍA DE LAS COMUNIDADES CAMPESINAS",
     "estado": "PRESENTADO",
     "fecha_presentacion": "2026-12-09T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
@@ -1468,7 +1721,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LOS REQUISITOS DE IDONEIDAD TÉCNICA PARA EL EJERCICIO DE LOS CARGOS DE CONTRALOR GENERAL DE LA REPÚBLICA Y DE VICECONTRALOR GENERAL DE LA REPÚBLICA.",
-    "estado": "EN COMISIÓN",
+    "estado": "Retirado por su Autor",
     "fecha_presentacion": "2026-11-26T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido Cívico Obras"
@@ -3085,7 +3338,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY DEL IMPUESTO A LA RENTA",
-    "estado": "APROBADO",
+    "estado": "Expediente de propuesta legislativa remitida al senado de la república",
     "fecha_presentacion": "2026-11-09T00:00:00.000-05:00",
     "proponente": "PODER EJECUTIVO",
     "bancada": ""
@@ -5263,7 +5516,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCENTIVA LA PARTICIPACIÓN DE EMPRESAS EXTRANJERAS ESPECIALIZADAS EN LA CONSTRUCCIÓN Y GESTIÓN DE CENTROS PENITENCIARIOS PARA FORTALECER LA LUCHA CONTRA EL CRIMEN.",
-    "estado": "EN COMISIÓN",
+    "estado": "CON DICTAMEN",
     "fecha_presentacion": "2026-10-19T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -5494,7 +5747,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 31336, LEY NACIONAL DEL CÁNCER, PARA FORTALECER LA OPORTUNIDAD Y CONTINUIDAD DE LA ATENCIÓN ONCOLÓGICA.",
-    "estado": "EN COMISIÓN",
+    "estado": "CON DICTAMEN",
     "fecha_presentacion": "2026-10-13T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -5648,7 +5901,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1297 PARA INCORPORAR DISPOSICIONES SOBRE LA COLABORACIÓN DE INSTITUCIONES PRIVADAS SIN FINES DE LUCRO PARA LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES SIN CUIDADOS PARENTALES O EN RIESGO DE PERDERLOS.",
-    "estado": "EN COMISIÓN",
+    "estado": "CON DICTAMEN",
     "fecha_presentacion": "2026-10-12T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -5747,7 +6000,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA RESPONSABILIDAD PENAL DE ADULTOS PARA ADOLESCENTES DE 14 A 17 AÑOS POR DELITOS GRAVES",
-    "estado": "EN AGENDA DEL PLENO",
+    "estado": "APROBADO",
     "fecha_presentacion": "2026-10-09T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -6616,7 +6869,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA RESPUESTA FRENTE A LOS DELITOS GRAVES COMETIDOS POR ADOLESCENTES Y SANCIONA SU RECLUTAMIENTO CRIMINAL.",
-    "estado": "EN AGENDA DEL PLENO",
+    "estado": "APROBADO",
     "fecha_presentacion": "2026-10-02T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -7111,7 +7364,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE MEDIDAS ESPECIALES PARA LA PROTECCIÓN DE LAS ESPECIES NATIVAS DE ALGARROBO.",
-    "estado": "EN COMISIÓN",
+    "estado": "CON DICTAMEN",
     "fecha_presentacion": "2026-09-25T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -7661,7 +7914,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "ACTUALIZACIÓN DE CONFORMIDAD CON LA SEGUNDA DISPOSICIÓN COMPLEMENTARIA TRANSITORIA DEL REGLAMENTO DEL CONGRESO - (ANTES PL 9305/2024-CR - CONGRESO).\nPROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 31980, LEY DE CREACIÓN DE UN RÉGIMEN ESPECIAL PARA EL CENTRO HISTÓRICO DE LIMA, A FIN DE PROTEGER SU PATRIMONIO CULTURAL Y FOMENTAR SU DESARROLLO INTEGRAL Y SOSTENIBLE, PARA ASEGURAR LA ACTIVIDAD ECONÓMICA RESPONSABLE (ANTES PL 9305/2024-CR - CONGRESO).",
-    "estado": "EN COMISIÓN",
+    "estado": "CON DICTAMEN",
     "fecha_presentacion": "2026-09-18T00:00:00.000-05:00",
     "proponente": "PODER EJECUTIVO",
     "bancada": ""
@@ -7815,7 +8068,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA UNIVERSALIZACIÓN DE LA FORTIFICACIÓN DEL ARROZ DESTINADO AL CONSUMO HUMANO DIRECTO\nACTUALIZACIÓN DE CONFORMIDAD CON LA SEGUNDA DISPOSICIÓN COMPLEMENTARIA TRANSITORIA DEL REGLAMENTO DEL CONGRESO - (ANTES PL 07940/2023-CR - CONGRESO)",
-    "estado": "EN COMISIÓN",
+    "estado": "CON DICTAMEN",
     "fecha_presentacion": "2026-09-18T00:00:00.000-05:00",
     "proponente": "PODER EJECUTIVO",
     "bancada": ""
@@ -8541,7 +8794,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA DE PROMOCIÓN Y REACTIVACIÓN DE LA MICRO Y PEQUEÑA EMPRESA (MYPE) ALIMENTARIA A TRAVÉS DE LA IMPLEMENTACIÓN DE LA CERTIFICACIÓN DEL SISTEMA DE ANÁLISIS DE PELIGROS Y PUNTOS CRÍTICOS DE CONTROL (HACCP) EN EL PERÚ. \nACTUALIZACIÓN DE CONFORMIDAD CON LA SEGUNDA DISPOSICIÓN COMPLEMENTARIA TRANSITORIA DEL REGLAMENTO DEL CONGRESO - (ANTES PL 01848/2021-CR - CONGRESO).",
-    "estado": "EN COMISIÓN",
+    "estado": "CON DICTAMEN",
     "fecha_presentacion": "2026-09-17T00:00:00.000-05:00",
     "proponente": "PODER EJECUTIVO",
     "bancada": ""
@@ -9278,7 +9531,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 27056, LEY DE CREACIÓN DEL SEGURO SOCIAL DE SALUD (ESSALUD), PARA FORTALECER LA ATENCIÓN OPORTUNA DE SUS ASEGURADOS.",
-    "estado": "EN COMISIÓN",
+    "estado": "CON DICTAMEN",
     "fecha_presentacion": "2026-09-15T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -10169,7 +10422,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1057, DECRETO LEGISLATIVO QUE REGULA EL RÉGIMEN ESPECIAL DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS, PARA PROTEGER LOS DERECHOS LABORALES DE LOS TRABAJADORES CON DIAGNÓSTICO DE CÁNCER",
-    "estado": "EN COMISIÓN",
+    "estado": "CON DICTAMEN",
     "fecha_presentacion": "2026-09-08T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -10862,7 +11115,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA INCORPORAR LA EXPLOTACIÓN PARA LA COMISIÓN DE ACTIVIDADES DELICTIVAS COMO FINALIDAD DE LA TRATA DE PERSONAS Y ESTABLECER LA NO PUNIBILIDAD DE SUS VÍCTIMAS.",
-    "estado": "EN AGENDA DEL PLENO",
+    "estado": "APROBADO",
     "fecha_presentacion": "2026-08-27T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
