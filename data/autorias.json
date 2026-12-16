@@ -1,5 +1,157 @@
 [
   {
+    "proyecto_ley": "01172-2026-2031-CD",
+    "persona": "Paucara Paxi, Carmela",
+    "dni": null,
+    "congresista_id": 222,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01172-2026-2031-CD",
+    "persona": "Figari Mendoza, Pier Paolo",
+    "dni": null,
+    "congresista_id": 180,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01172-2026-2031-CD",
+    "persona": "Takayama Jiménez, Liliana Milagros",
+    "dni": null,
+    "congresista_id": 245,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01172-2026-2031-CD",
+    "persona": "Beteta Rubín, Karina Juliza",
+    "dni": null,
+    "congresista_id": 153,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01172-2026-2031-CD",
+    "persona": "Gatica Vega, Francisco Javier",
+    "dni": null,
+    "congresista_id": 184,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01172-2026-2031-CD",
+    "persona": "Abensur Pinasco, Jaime Américo",
+    "dni": null,
+    "congresista_id": 141,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01172-2026-2031-CD",
+    "persona": "Pacheco Quispe, Marco Antonio",
+    "dni": null,
+    "congresista_id": 216,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01172-2026-2031-CD",
+    "persona": "Valqui Ordoñez, Jhonn Brayam",
+    "dni": null,
+    "congresista_id": 252,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01172-2026-2031-CD",
+    "persona": "Andrade Salguero de Alvarez, Gladys Griselda",
+    "dni": null,
+    "congresista_id": 147,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01171-2026-2031-CD",
+    "persona": "Yonz Nuñez, Mady Veronica",
+    "dni": null,
+    "congresista_id": 258,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01171-2026-2031-CD",
+    "persona": "Rocha Gallegos, Roxana María",
+    "dni": null,
+    "congresista_id": 236,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01171-2026-2031-CD",
+    "persona": "De Paz Lancho, Leo Miguel",
+    "dni": null,
+    "congresista_id": 171,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01171-2026-2031-CD",
+    "persona": "Krklec Torres, Frank",
+    "dni": null,
+    "congresista_id": 197,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01171-2026-2031-CD",
+    "persona": "Cipriani Thorne, Javier José María",
+    "dni": null,
+    "congresista_id": 167,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01169-2026-2031-CD",
+    "persona": "Muedas Balbiese, César Augusto",
+    "dni": null,
+    "congresista_id": 213,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01169-2026-2031-CD",
+    "persona": "Meneses Crispin, Ángel Renato",
+    "dni": null,
+    "congresista_id": 210,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01169-2026-2031-CD",
+    "persona": "Huilca Flores, Indira Isabel",
+    "dni": null,
+    "congresista_id": 194,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01169-2026-2031-CD",
+    "persona": "Manrique Olivera, Bernardino Jair",
+    "dni": null,
+    "congresista_id": 203,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01169-2026-2031-CD",
+    "persona": "Buitrón Martínez, Freshman",
+    "dni": null,
+    "congresista_id": 156,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
     "proyecto_ley": "01167-2026-2031-CD",
     "persona": "Flores Valdizan, Marco Antonio",
     "dni": null,
@@ -169,7 +321,7 @@
   },
   {
     "proyecto_ley": "01164-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -361,7 +513,7 @@
   },
   {
     "proyecto_ley": "01157-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -473,7 +625,7 @@
   },
   {
     "proyecto_ley": "01154-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -481,7 +633,7 @@
   },
   {
     "proyecto_ley": "01152-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -577,7 +729,7 @@
   },
   {
     "proyecto_ley": "01151-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -641,7 +793,7 @@
   },
   {
     "proyecto_ley": "01150-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -1089,7 +1241,7 @@
   },
   {
     "proyecto_ley": "01140-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -2929,7 +3081,7 @@
   },
   {
     "proyecto_ley": "01110-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -3281,7 +3433,7 @@
   },
   {
     "proyecto_ley": "01102-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -3377,7 +3529,7 @@
   },
   {
     "proyecto_ley": "01100-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -3449,7 +3601,7 @@
   },
   {
     "proyecto_ley": "01099-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -3489,7 +3641,7 @@
   },
   {
     "proyecto_ley": "01098-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -3577,7 +3729,7 @@
   },
   {
     "proyecto_ley": "01097-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -4769,7 +4921,7 @@
   },
   {
     "proyecto_ley": "01075-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -5129,7 +5281,7 @@
   },
   {
     "proyecto_ley": "01070-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -5273,7 +5425,7 @@
   },
   {
     "proyecto_ley": "01067-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -5329,7 +5481,7 @@
   },
   {
     "proyecto_ley": "01066-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -6305,7 +6457,7 @@
   },
   {
     "proyecto_ley": "01053-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -7009,7 +7161,7 @@
   },
   {
     "proyecto_ley": "01041-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -7049,7 +7201,7 @@
   },
   {
     "proyecto_ley": "01040-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -7409,7 +7561,7 @@
   },
   {
     "proyecto_ley": "01032-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -7497,7 +7649,7 @@
   },
   {
     "proyecto_ley": "01030-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -8337,7 +8489,7 @@
   },
   {
     "proyecto_ley": "01015-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -8417,7 +8569,7 @@
   },
   {
     "proyecto_ley": "01014-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -8473,7 +8625,7 @@
   },
   {
     "proyecto_ley": "01013-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -8961,7 +9113,7 @@
   },
   {
     "proyecto_ley": "01005-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -9281,7 +9433,7 @@
   },
   {
     "proyecto_ley": "01000-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -9713,7 +9865,7 @@
   },
   {
     "proyecto_ley": "00992-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -9865,7 +10017,7 @@
   },
   {
     "proyecto_ley": "00990-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -10193,7 +10345,7 @@
   },
   {
     "proyecto_ley": "00985-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -10569,7 +10721,7 @@
   },
   {
     "proyecto_ley": "00978-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -12073,7 +12225,7 @@
   },
   {
     "proyecto_ley": "00951-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -12553,7 +12705,7 @@
   },
   {
     "proyecto_ley": "00942-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -12657,7 +12809,7 @@
   },
   {
     "proyecto_ley": "00940-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -12841,7 +12993,7 @@
   },
   {
     "proyecto_ley": "00937-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -12953,7 +13105,7 @@
   },
   {
     "proyecto_ley": "00935-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -13713,7 +13865,7 @@
   },
   {
     "proyecto_ley": "00922-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -14297,7 +14449,7 @@
   },
   {
     "proyecto_ley": "00913-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -15769,7 +15921,7 @@
   },
   {
     "proyecto_ley": "00890-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -17441,7 +17593,7 @@
   },
   {
     "proyecto_ley": "00861-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -17513,7 +17665,7 @@
   },
   {
     "proyecto_ley": "00860-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -17593,7 +17745,7 @@
   },
   {
     "proyecto_ley": "00859-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -18329,7 +18481,7 @@
   },
   {
     "proyecto_ley": "00851-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -18497,7 +18649,7 @@
   },
   {
     "proyecto_ley": "00849-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -18553,7 +18705,7 @@
   },
   {
     "proyecto_ley": "00846-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -18641,7 +18793,7 @@
   },
   {
     "proyecto_ley": "00843-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -19033,7 +19185,7 @@
   },
   {
     "proyecto_ley": "00836-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -19545,7 +19697,7 @@
   },
   {
     "proyecto_ley": "00827-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -19833,7 +19985,7 @@
   },
   {
     "proyecto_ley": "00823-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -19977,7 +20129,7 @@
   },
   {
     "proyecto_ley": "00820-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -20113,7 +20265,7 @@
   },
   {
     "proyecto_ley": "00817-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -20241,7 +20393,7 @@
   },
   {
     "proyecto_ley": "00815-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -20417,7 +20569,7 @@
   },
   {
     "proyecto_ley": "00811-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -20473,7 +20625,7 @@
   },
   {
     "proyecto_ley": "00810-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -20809,7 +20961,7 @@
   },
   {
     "proyecto_ley": "00805-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -21081,7 +21233,7 @@
   },
   {
     "proyecto_ley": "00799-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -21657,7 +21809,7 @@
   },
   {
     "proyecto_ley": "00787-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -21905,7 +22057,7 @@
   },
   {
     "proyecto_ley": "00782-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -22241,7 +22393,7 @@
   },
   {
     "proyecto_ley": "00769-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -22385,7 +22537,7 @@
   },
   {
     "proyecto_ley": "00762-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -23921,7 +24073,7 @@
   },
   {
     "proyecto_ley": "00732-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -25873,7 +26025,7 @@
   },
   {
     "proyecto_ley": "00707-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -25961,7 +26113,7 @@
   },
   {
     "proyecto_ley": "00706-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -29713,7 +29865,7 @@
   },
   {
     "proyecto_ley": "00636-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -29793,7 +29945,7 @@
   },
   {
     "proyecto_ley": "00634-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -29849,7 +30001,7 @@
   },
   {
     "proyecto_ley": "00633-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -29953,7 +30105,7 @@
   },
   {
     "proyecto_ley": "00632-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -30561,7 +30713,7 @@
   },
   {
     "proyecto_ley": "00618-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -30601,7 +30753,7 @@
   },
   {
     "proyecto_ley": "00617-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -30641,7 +30793,7 @@
   },
   {
     "proyecto_ley": "00616-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -31153,7 +31305,7 @@
   },
   {
     "proyecto_ley": "00605-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -31337,7 +31489,7 @@
   },
   {
     "proyecto_ley": "00603-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -31401,7 +31553,7 @@
   },
   {
     "proyecto_ley": "00602-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -33081,7 +33233,7 @@
   },
   {
     "proyecto_ley": "00568-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -33897,7 +34049,7 @@
   },
   {
     "proyecto_ley": "00557-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -35145,7 +35297,7 @@
   },
   {
     "proyecto_ley": "00534-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -36377,7 +36529,7 @@
   },
   {
     "proyecto_ley": "00506-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -36465,7 +36617,7 @@
   },
   {
     "proyecto_ley": "00505-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -36625,7 +36777,7 @@
   },
   {
     "proyecto_ley": "00502-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -36721,7 +36873,7 @@
   },
   {
     "proyecto_ley": "00501-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -36969,7 +37121,7 @@
   },
   {
     "proyecto_ley": "00480-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -37321,7 +37473,7 @@
   },
   {
     "proyecto_ley": "00472-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -37393,7 +37545,7 @@
   },
   {
     "proyecto_ley": "00470-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -38169,7 +38321,7 @@
   },
   {
     "proyecto_ley": "00455-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -38425,7 +38577,7 @@
   },
   {
     "proyecto_ley": "00450-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -38537,7 +38689,7 @@
   },
   {
     "proyecto_ley": "00448-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -38593,7 +38745,7 @@
   },
   {
     "proyecto_ley": "00447-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -38633,7 +38785,7 @@
   },
   {
     "proyecto_ley": "00446-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -39641,7 +39793,7 @@
   },
   {
     "proyecto_ley": "00424-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -40577,7 +40729,7 @@
   },
   {
     "proyecto_ley": "00373-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -41625,7 +41777,7 @@
   },
   {
     "proyecto_ley": "00214-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -42345,7 +42497,7 @@
   },
   {
     "proyecto_ley": "00200-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -42945,7 +43097,7 @@
   },
   {
     "proyecto_ley": "00188-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -43089,7 +43241,7 @@
   },
   {
     "proyecto_ley": "00185-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -43521,7 +43673,7 @@
   },
   {
     "proyecto_ley": "00177-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -43953,7 +44105,7 @@
   },
   {
     "proyecto_ley": "00169-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -44289,7 +44441,7 @@
   },
   {
     "proyecto_ley": "00164-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -44329,7 +44481,7 @@
   },
   {
     "proyecto_ley": "00163-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -44449,7 +44601,7 @@
   },
   {
     "proyecto_ley": "00161-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -44945,7 +45097,7 @@
   },
   {
     "proyecto_ley": "00152-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -45625,7 +45777,7 @@
   },
   {
     "proyecto_ley": "00134-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -45897,7 +46049,7 @@
   },
   {
     "proyecto_ley": "00128-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -47129,7 +47281,7 @@
   },
   {
     "proyecto_ley": "00107-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -47217,7 +47369,7 @@
   },
   {
     "proyecto_ley": "00106-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -47401,7 +47553,7 @@
   },
   {
     "proyecto_ley": "00104-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -47649,7 +47801,7 @@
   },
   {
     "proyecto_ley": "00099-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -48049,7 +48201,7 @@
   },
   {
     "proyecto_ley": "00091-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -48073,7 +48225,7 @@
   },
   {
     "proyecto_ley": "00090-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -48497,7 +48649,7 @@
   },
   {
     "proyecto_ley": "00081-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -49065,7 +49217,7 @@
   },
   {
     "proyecto_ley": "00074-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -49609,7 +49761,7 @@
   },
   {
     "proyecto_ley": "00064-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -50001,7 +50153,7 @@
   },
   {
     "proyecto_ley": "00058-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -50433,7 +50585,7 @@
   },
   {
     "proyecto_ley": "00048-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -50545,7 +50697,7 @@
   },
   {
     "proyecto_ley": "00047-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -50689,7 +50841,7 @@
   },
   {
     "proyecto_ley": "00045-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -50777,7 +50929,7 @@
   },
   {
     "proyecto_ley": "00043-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -51137,7 +51289,7 @@
   },
   {
     "proyecto_ley": "00039-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -51249,7 +51401,7 @@
   },
   {
     "proyecto_ley": "00037-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -51369,7 +51521,7 @@
   },
   {
     "proyecto_ley": "00035-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -51489,7 +51641,7 @@
   },
   {
     "proyecto_ley": "00034-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -51545,7 +51697,7 @@
   },
   {
     "proyecto_ley": "00033-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -51641,7 +51793,7 @@
   },
   {
     "proyecto_ley": "00032-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,
@@ -51921,7 +52073,7 @@
   },
   {
     "proyecto_ley": "00027-2026-2031-CD",
-    "persona": "Yonz Nuñez, Mady Verónica",
+    "persona": "Yonz Nuñez, Mady Veronica",
     "dni": null,
     "congresista_id": 258,
     "sexo": null,

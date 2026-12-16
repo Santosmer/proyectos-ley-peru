@@ -1,5 +1,60 @@
 [
   {
+    "proyecto_ley": "01172-2026-2031-CD",
+    "ply_num": 1172,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA LEY QUE MODIFICA LA LEY 31458, LEY QUE RECONOCE LAS OLLAS COMUNES, PARA AMPLIAR SU COBERTURA EN CASO DE EMERGENCIA POR DESASTRES NATURALES.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-16T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Fuerza Popular"
+  },
+  {
+    "proyecto_ley": "01171-2026-2031-CD",
+    "ply_num": 1171,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1297 PARA GARANTIZAR EL ACCESO Y LA CONTINUIDAD DE LOS SERVICIOS Y PRESTACIONES DURANTE LA ADOPCIÓN.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-16T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01170-2026-2031-CD",
+    "ply_num": 1170,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30321, LEY QUE CREA EL FONDO DE CONTINGENCIA PARA REMEDIACIÓN AMBIENTAL.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-16T00:00:00.000-05:00",
+    "proponente": "PODER EJECUTIVO",
+    "bancada": ""
+  },
+  {
+    "proyecto_ley": "01169-2026-2031-CD",
+    "ply_num": 1169,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA LUCHA CONTRA LA CRIMINALIDAD ORGANIZADA MEDIANTE LA INCORPORACIÓN DE UNA AGRAVANTE POR ABUSO DE LA FUNCIÓN POLICIAL Y MILITAR.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-16T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Ahora Nación"
+  },
+  {
+    "proyecto_ley": "01168-2026-2031-CD",
+    "ply_num": 1168,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO N° 728, LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL, A LOS TRABAJADORES A PLAZO INDETERMINADO DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA QUE SE ENCUENTRAN SUJETOS AL RÉGIMEN ESPECIAL DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS (CAS) - DECRETO LEGISLATIVO Nº 1057.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-16T00:00:00.000-05:00",
+    "proponente": "Instituciones Públicas Autónomas",
+    "bancada": ""
+  },
+  {
     "proyecto_ley": "01167-2026-2031-CD",
     "ply_num": 1167,
     "periodo": 2026,
@@ -4308,7 +4363,7 @@
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LAS GARANTIAS PREVISTAS EN LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE PERMITIR LAS DETENCIONES POR ORDEN JUDICIAL SALVAGUARDANDO EL DERECHO DE SUFRAGIO.\nACTUALIZACIÓN DE CONFORMIDAD CON EL ACUERDO DE JUNTA DE PORTAVOCES N° 031-2026-2027/JUNTA CÁMARA DE DIPUTADOS ADOPTADO EN SESIÓN DEL 8 DE SETIEMBRE DE 2026 - (ANTES PL 14254/2025-DP).  \n",
     "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-11-05T00:00:00.000-05:00",
-    "proponente": "Defensoría del Pueblo",
+    "proponente": "Instituciones Públicas Autónomas",
     "bancada": ""
   },
   {
@@ -4319,7 +4374,7 @@
     "titulo": "PROPOSICIÓN LEGISLATIVA DEL SISTEMA NACIONAL DE SERVICIOS DE PROTECCIÓN INTEGRAL CON ENFOQUE PREVENTIVO DE NIÑAS, NIÑOS Y ADOLESCENTES\nACTUALIZACIÓN DE CONFORMIDAD CON EL ACUERDO DE JUNTA DE PORTAVOCES N° 031-2026-2027/JUNTA CÁMARA DE DIPUTADOS ADOPTADO EN SESIÓN DEL 8 DE SETIEMBRE DE 2026 - (ANTES PL 13063/2025-DP)",
     "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-11-05T00:00:00.000-05:00",
-    "proponente": "Defensoría del Pueblo",
+    "proponente": "Instituciones Públicas Autónomas",
     "bancada": ""
   },
   {
@@ -4330,7 +4385,7 @@
     "titulo": "PROPOSICIÓN LEGISLATIVA PARA EL FORTALECIMIENTO DE LA AUTORIDAD NACIONAL DE CONTROL DEL MINISTERIO PÚBLICO.\nACTUALIZACIÓN DE CONFORMIDAD CON EL ACUERDO DE JUNTA DE PORTAVOCES N° 031-2026-2027/JUNTA CÁMARA DE DIPUTADOS ADOPTADO EN SESIÓN DEL 8 DE SETIEMBRE DE 2026 - (ANTES PL 11662/2024-DP).  \n",
     "estado": "PRESENTADO",
     "fecha_presentacion": "2026-11-05T00:00:00.000-05:00",
-    "proponente": "Defensoría del Pueblo",
+    "proponente": "Instituciones Públicas Autónomas",
     "bancada": ""
   },
   {
@@ -4341,7 +4396,7 @@
     "titulo": "PROPOSICIÓN LEGISLATIVA PARA EL FORTALECIMIENTO DE LA AUTORIDAD NACIONAL DE CONTROL DEL PODER JUDICIAL \nACTUALIZACIÓN DE CONFORMIDAD CON EL ACUERDO DE JUNTA DE PORTAVOCES N° 031-2026-2027/JUNTA CÁMARA DE DIPUTADOS ADOPTADO EN SESIÓN DEL 8 DE SETIEMBRE DE 2026 - (ANTES PL 11661/2024-DP)",
     "estado": "PRESENTADO",
     "fecha_presentacion": "2026-11-05T00:00:00.000-05:00",
-    "proponente": "Defensoría del Pueblo",
+    "proponente": "Instituciones Públicas Autónomas",
     "bancada": ""
   },
   {
@@ -4352,7 +4407,7 @@
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 26520. LEY ORGÁNICA DE LA DEFENSORÍA DEL PUEBLO Y EL DECRETO LEGISLATIVO 1256, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE PREVENCIÓN Y ELIMINACIÓN DE BARRERAS BUROCRÁTICAS.\nACTUALIZACIÓN DE CONFORMIDAD CON EL ACUERDO DE JUNTA DE PORTAVOCES N° 031-2026-2027/JUNTA CÁMARA DE DIPUTADOS ADOPTADO EN SESIÓN DEL 8 DE SETIEMBRE DE 2026 - (ANTES PL 11447/2024-DP).  \n",
     "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-11-05T00:00:00.000-05:00",
-    "proponente": "Defensoría del Pueblo",
+    "proponente": "Instituciones Públicas Autónomas",
     "bancada": ""
   },
   {
@@ -4363,7 +4418,7 @@
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30916, LEY ORGÁNICA DE LA JUNTA NACIONAL DE JUSTICIA, LA LEY ORGÁNICA DEL PODER JUDICIAL Y LA LEY ORGÁNICA DEL MINISTERIO PÚBLICO.\nACTUALIZACIÓN DE CONFORMIDAD CON EL ACUERDO DE JUNTA DE PORTAVOCES N° 031-2026-2027/JUNTA CÁMARA DE DIPUTADOS ADOPTADO EN SESIÓN DEL 8 DE SETIEMBRE DE 2026 - (ANTES PL 11393/2024-DP).  ",
     "estado": "PRESENTADO",
     "fecha_presentacion": "2026-11-05T00:00:00.000-05:00",
-    "proponente": "Defensoría del Pueblo",
+    "proponente": "Instituciones Públicas Autónomas",
     "bancada": ""
   },
   {
@@ -4396,7 +4451,7 @@
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY N° 30916, LEY ORGÁNICA DE LA JUNTA NACIONAL DE JUSTICIA, LA LEY ORGÁNICA DEL PODER JUDICIAL Y LA LEY ORGÁNICA DEL MINISTERIO PÚBLICO.",
     "estado": "PRESENTADO",
     "fecha_presentacion": "2026-11-05T00:00:00.000-05:00",
-    "proponente": "Defensoría del Pueblo",
+    "proponente": "Instituciones Públicas Autónomas",
     "bancada": ""
   },
   {
@@ -4418,7 +4473,7 @@
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA LA APROBACIÓN DE FERIADOS NACIONALES Y DÍAS NO LABORABLES.\nACTUALIZACIÓN DE CONFORMIDAD CON EL ACUERDO DE JUNTA DE PORTAVOCES N° 031-2026-2027/JUNTA CÁMARA DE DIPUTADOS ADOPTADO EN SESIÓN DEL 8 DE SETIEMBRE DE 2026 - (ANTES PL 10424/2024-DP).  ",
     "estado": "PRESENTADO",
     "fecha_presentacion": "2026-11-05T00:00:00.000-05:00",
-    "proponente": "Defensoría del Pueblo",
+    "proponente": "Instituciones Públicas Autónomas",
     "bancada": ""
   },
   {
@@ -4440,7 +4495,7 @@
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL TEXTO ÚNICO ORDENADO DEL CÓDIGO DE EJECUCIÓN PENAL.\nACTUALIZACIÓN DE CONFORMIDAD CON EL ACUERDO DE JUNTA DE PORTAVOCES N° 031-2026-2027/JUNTA CÁMARA DE DIPUTADOS ADOPTADO EN SESIÓN DEL 8 DE SETIEMBRE DE 2026 - (ANTES PL 10407/2024-DP).  ",
     "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-11-05T00:00:00.000-05:00",
-    "proponente": "Defensoría del Pueblo",
+    "proponente": "Instituciones Públicas Autónomas",
     "bancada": ""
   },
   {
@@ -6528,7 +6583,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 31917, LEY DE TRANSPORTE PÚBLICO DE PERSONAS EN VEHÍCULOS AUTOMOTORES MENORES, CATEGORÍA VEHICULAR L5, PARA REGULAR LA PRESTACIÓN DEL SERVICIO ESPECIAL MEDIANTE TRIMÓVILES NO MOTORIZADOS.",
-    "estado": "EN COMISIÓN",
+    "estado": "CON DICTAMEN",
     "fecha_presentacion": "2026-10-13T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
