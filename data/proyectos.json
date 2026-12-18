@@ -1,5 +1,71 @@
 [
   {
+    "proyecto_ley": "01186-2026-2031-CD",
+    "ply_num": 1186,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29230 PARA AGILIZAR LOS PROCEDIMIENTOS DE OBRAS POR IMPUESTOS EN SITUACIONES DE EMERGENCIA Y PRECISAR LA GESTIÓN DE LOS SERVICIOS.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-17T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01185-2026-2031-CD",
+    "ply_num": 1185,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROHÍBE LA APLICACIÓN DE LA SHARÍA Y DE OTROS SISTEMAS NORMATIVOS DE BASE RELIGIOSA QUE PRETENDAN EJERCER FUNCIONES JURISDICCIONALES O SANCIONADORAS PARALELAS AL ESTADO, Y PROTEGE LOS DERECHOS FUNDAMENTALES DE LAS MUJERES, NIÑAS, NIÑOS Y ADOLESCENTES.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-17T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01184-2026-2031-CD",
+    "ply_num": 1184,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA CONDONACIÓN EXTRAORDINARIA DE LAS MULTAS ADMINISTRATIVAS IMPUESTAS POR LOS GOBIERNOS LOCALES A LAS INSTITUCIONES EDUCATIVAS PÚBLICAS POR CARECER DEL CERTIFICADO DE INSPECCIÓN TÉCNICA DE SEGURIDAD EN EDIFICACIONES Y DICTA MEDIDAS PARA GARANTIZAR LA SEGURIDAD Y LA CONTINUIDAD DEL SERVICIO EDUCATIVO.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-17T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01183-2026-2031-CD",
+    "ply_num": 1183,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 32412, EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y LA LEY 30077 PARA PROHIBIR EL USO DE MERCURIO EN ECOSISTEMAS AMBIENTAL Y SOCIALMENTE VULNERABLES Y TIPIFICAR SU LIBERACIÓN Y USO ILEGAL.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-17T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01182-2026-2031-CD",
+    "ply_num": 1182,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE MEDIDAS PARA ACELERAR EL CIERRE DE BRECHAS DE SERVICIOS BÁSICOS EN LOCALES EDUCATIVOS PÚBLICOS.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-17T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Fuerza Popular"
+  },
+  {
+    "proyecto_ley": "01181-2026-2031-CD",
+    "ply_num": 1181,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE A LAS RONDAS URBANAS COMO ENTIDADES INDEPENDIENTES DE PARTICIPACIÓN CIUDADANA QUE APORTAN AL SISTEMA NACIONAL DE SEGURIDAD CIUDADANA.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-17T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Juntos por el Perú"
+  },
+  {
     "proyecto_ley": "01180-2026-2031-CD",
     "ply_num": 1180,
     "periodo": 2026,
@@ -11676,7 +11742,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL ARTÍCULO 133-A EN LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA GARANTIZAR LA TRANSPARENCIA Y LA EFECTIVIDAD DE LAS TRANSFERENCIAS DE LOS RECURSOS A LAS MUNICIPALIDADES DE CENTROS POBLADOS.",
-    "estado": "EN COMISIÓN",
+    "estado": "CON DICTAMEN",
     "fecha_presentacion": "2026-09-02T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
