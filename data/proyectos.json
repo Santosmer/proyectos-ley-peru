@@ -1,5 +1,38 @@
 [
   {
+    "proyecto_ley": "01194-2026-2031-CD",
+    "ply_num": 1194,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, PARA FORTALECER LA REVOCACIÓN DEL CONSENTIMIENTO PUBLICITARIO, LA PROTECCIÓN DE LAS PERSONAS ADULTAS MAYORES E INSTITUIR EL RÉGIMEN DE EXCLUSIÓN VOLUNTARIA DE COMUNICACIONES COMERCIALES (MODO NO SPAM)",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-18T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Fuerza Popular"
+  },
+  {
+    "proyecto_ley": "01193-2026-2031-CD",
+    "ply_num": 1193,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE ELIMINA LA PARTICIPACIÓN ELECTORAL TERRITORIAL MÍNIMA COMO CAUSAL DE CANCELACIÓN DE LA INSCRIPCIÓN DE LOS PARTIDOS POLÍTICOS.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-18T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido Cívico Obras"
+  },
+  {
+    "proyecto_ley": "01192-2026-2031-CD",
+    "ply_num": 1192,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA DE GESTIÓN INTEGRADA DE LA MOVILIDAD EN CONURBACIONES INTERPROVINCIALES Y CORREDORES URBANO-REGIONALES.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-18T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido Cívico Obras"
+  },
+  {
     "proyecto_ley": "01191-2026-2031-CD",
     "ply_num": 1191,
     "periodo": 2026,

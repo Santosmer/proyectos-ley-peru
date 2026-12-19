@@ -1,5 +1,181 @@
 [
   {
+    "proyecto_ley": "01194-2026-2031-CD",
+    "persona": "Bobadilla Galindo, Ángel Bruno",
+    "dni": null,
+    "congresista_id": 154,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01194-2026-2031-CD",
+    "persona": "Ticlla Rafael, Segundo Senovio",
+    "dni": null,
+    "congresista_id": 247,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01194-2026-2031-CD",
+    "persona": "Patiño Urco, Ana Bertha",
+    "dni": null,
+    "congresista_id": 221,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01194-2026-2031-CD",
+    "persona": "Dodero Jovich, Pierangeli Daniela",
+    "dni": null,
+    "congresista_id": 172,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01194-2026-2031-CD",
+    "persona": "Takayama Jiménez, Liliana Milagros",
+    "dni": null,
+    "congresista_id": 245,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01194-2026-2031-CD",
+    "persona": "Meza Rivera, Flor de Jesús",
+    "dni": null,
+    "congresista_id": 211,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01194-2026-2031-CD",
+    "persona": "Gamarra Pita, Luzmila María del Carmen",
+    "dni": null,
+    "congresista_id": 182,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01194-2026-2031-CD",
+    "persona": "Valqui Ordoñez, Jhonn Brayam",
+    "dni": null,
+    "congresista_id": 252,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01194-2026-2031-CD",
+    "persona": "Columbus Murata, Diethell",
+    "dni": null,
+    "congresista_id": 169,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01194-2026-2031-CD",
+    "persona": "Castro Grández, Royser",
+    "dni": null,
+    "congresista_id": 162,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01193-2026-2031-CD",
+    "persona": "Albañil Carmona, Henry Antonio",
+    "dni": null,
+    "congresista_id": 144,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01193-2026-2031-CD",
+    "persona": "Yataco Torrealva, José Ricardo",
+    "dni": null,
+    "congresista_id": 257,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01193-2026-2031-CD",
+    "persona": "Camargo Porta, Raúl Jesús",
+    "dni": null,
+    "congresista_id": 159,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01193-2026-2031-CD",
+    "persona": "Peralta Jorpa, Máximo",
+    "dni": null,
+    "congresista_id": 224,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01193-2026-2031-CD",
+    "persona": "Eusebio Padilla, Arturo César",
+    "dni": null,
+    "congresista_id": 176,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01193-2026-2031-CD",
+    "persona": "Cabrera Nieto, Juan César",
+    "dni": null,
+    "congresista_id": 157,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01193-2026-2031-CD",
+    "persona": "Medina Stein, Andrea Dayna",
+    "dni": null,
+    "congresista_id": 208,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01192-2026-2031-CD",
+    "persona": "Peralta Jorpa, Máximo",
+    "dni": null,
+    "congresista_id": 224,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01192-2026-2031-CD",
+    "persona": "Valqui Calderón, Demetrio Flavio",
+    "dni": null,
+    "congresista_id": 251,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01192-2026-2031-CD",
+    "persona": "López Letona, Heber",
+    "dni": null,
+    "congresista_id": 201,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01192-2026-2031-CD",
+    "persona": "Camargo Porta, Raúl Jesús",
+    "dni": null,
+    "congresista_id": 159,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01192-2026-2031-CD",
+    "persona": "Albañil Carmona, Henry Antonio",
+    "dni": null,
+    "congresista_id": 144,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
     "proyecto_ley": "01191-2026-2031-CD",
     "persona": "Gonzales Delgado, Gabriel Robertino",
     "dni": null,
