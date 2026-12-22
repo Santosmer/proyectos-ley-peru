@@ -1,5 +1,137 @@
 [
   {
+    "proyecto_ley": "01234-2026-2031-CD",
+    "ply_num": 1234,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA PROGRESIVAMENTE AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728 LOS TRABAJADORES DEL JURADO NACIONAL DE ELECCIONES (JNE) CONTRATADOS A PLAZO INDETERMINADO BAJO EL DECRETO LEGISLATIVO 1057.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-22T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Juntos por el Perú"
+  },
+  {
+    "proyecto_ley": "01233-2026-2031-CD",
+    "ply_num": 1233,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA INTERVENCIÓN DEL AMICUS CURIAE Y PROMUEVE LA PARTICIPACIÓN DE LAS CLÍNICAS Y CONSULTORIOS JURÍDICOS EN LOS PROCESOS CONSTITUCIONALES Y JUDICIALES, Y EN LOS PROCEDIMIENTOS ADMINISTRATIVOS.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-22T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido del Buen Gobierno"
+  },
+  {
+    "proyecto_ley": "01232-2026-2031-CD",
+    "ply_num": 1232,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 27908, LEY DE RONDAS CAMPESINAS, PARA PRECISAR LOS LÍMITES DE SU INTERVENCIÓN CONFORME A LOS DERECHOS FUNDAMENTALES.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-22T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01231-2026-2031-CD",
+    "ply_num": 1231,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LOS ARTÍCULOS 1, 2 Y 3 DE LA LEY N° 28948, LEY DE INSTITUCIONALIZACIÓN DEL CONSEJO NACIONAL DE DECANOS DE LOS COLEGIOS PROFESIONALES DEL PERÚ",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-22T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01230-2026-2031-CD",
+    "ply_num": 1230,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA EL ACCESO A LA INFORMACIÓN SOBRE LAS TARIFAS DE LOS PROCEDIMIENTOS MÉDICOS Y SANITARIOS EN LAS INSTITUCIONES PRESTADORAS DE SERVICIOS DE SALUD PÚBLICAS, PRIVADAS Y MIXTAS.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-22T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido del Buen Gobierno"
+  },
+  {
+    "proyecto_ley": "01229-2026-2031-CD",
+    "ply_num": 1229,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE AGRAVA LAS PENAS HASTA CADENA PERPETUA PARA MIEMBROS DE LA POLICÍA NACIONAL DEL PERÚ, LAS FUERZAS ARMADAS Y EL INSTITUTO NACIONAL PENITENCIARIO QUE COMETAN DELITOS VINCULADOS AL CRIMEN ORGANIZADO Y DELITOS CONEXOS",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-22T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Fuerza Popular"
+  },
+  {
+    "proyecto_ley": "01228-2026-2031-CD",
+    "ply_num": 1228,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA VERIFICACIÓN DE IDENTIDAD Y LA PROTECCIÓN DE LOS MENORES DE EDAD, Y PREVIENE LA LUDOPATÍA EN LOS JUEGOS Y APUESTAS DEPORTIVAS A DISTANCIA.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-22T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01227-2026-2031-CD",
+    "ply_num": 1227,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROTEGE EL ACCESO GRATUITO A LOS SERVICIOS HIGIÉNICOS DE LOS CONSUMIDORES EN ESTABLECIMIENTOS ABIERTOS AL PÚBLICO ",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-22T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Juntos por el Perú"
+  },
+  {
+    "proyecto_ley": "01226-2026-2031-CD",
+    "ply_num": 1226,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE DISPONE LA IMPLEMENTACIÓN OBLIGATORIA DE LA EDUCACIÓN EN SEGURIDAD VIAL DESDE LA NIÑEZ Y ESTABLECE MEDIDAS PARA ENTORNOS ESCOLARES SEGUROS.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-22T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido del Buen Gobierno"
+  },
+  {
+    "proyecto_ley": "01225-2026-2031-CD",
+    "ply_num": 1225,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, PARA REGULAR LA REHABILITACIÓN EXCEPCIONAL DE LICENCIAS DE CONDUCIR CANCELADAS DE CLASES A Y B PARA VEHÍCULOS AUTOMOTORES.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-22T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Juntos por el Perú"
+  },
+  {
+    "proyecto_ley": "01224-2026-2031-CD",
+    "ply_num": 1224,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA FISCALIZACIÓN CIUDADANA DE TRÁNSITO Y TRANSPORTE.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-22T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido del Buen Gobierno"
+  },
+  {
+    "proyecto_ley": "01223-2026-2031-CD",
+    "ply_num": 1223,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA INSPECCIÓN TÉCNICA VEHICULAR PARA MAYOR SEGURIDAD VIAL Y MENOR CONTAMINACIÓN AMBIENTAL.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-22T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido del Buen Gobierno"
+  },
+  {
     "proyecto_ley": "01222-2026-2031-CD",
     "ply_num": 1222,
     "periodo": 2026,
@@ -82,7 +214,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE LA LABOR DEL GUARDABOSQUE COMUNAL.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido Cívico Obras"
@@ -93,7 +225,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA INSCRIPCIÓN OBLIGATORIA Y CREA EL REGISTRO DE MAQUINARIA PESADA UTILIZADA EN ACTIVIDADES MINERAS.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -104,7 +236,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE QUE LAS REQUISITORIAS POR LOS DELITOS DE PARRICIDIO, HOMICIDIO CALIFICADO, HOMICIDIO CALIFICADO POR LA CONDICIÓN DE LA VÍCTIMA Y SECUESTRO NO CADUCAN HASTA LA EFECTIVA DETENCIÓN DEL REQUISITORIADO.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -115,7 +247,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN DE RESOLUCIÓN LEGISLATIVA DE LA CÁMARA DE DIPUTADOS CON LA QUE SE IMPONE AL DIPUTADO HEBER LÓPEZ LETONA LA SANCIÓN DE SUSPENSIÓN EN EL EJERCICIO DEL CARGO Y DESCUENTO DE SUS HABERES POR CIENTO VEINTE DÍAS DE LEGISLATURA",
-    "estado": "APROBADO",
+    "estado": "AUTÓGRAFA",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido Cívico Obras"
@@ -126,7 +258,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA LA ATENCIÓN PREFERENTE E INTEGRAL DE LAS NIÑAS, NIÑOS Y ADOLESCENTES CON VIH EN SALUD, EDUCACIÓN Y PROTECCIÓN SOCIAL",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -137,7 +269,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL DISTRITO DE INDIANA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO, AL ÁMBITO DEL PLAN DE CIERRE DE BRECHAS PARA LA POBLACIÓN DEL ÁMBITO PETROLERO Y A SU MUNICIPALIDAD DISTRITAL COMO BENEFICIARIA DEL FIDEICOMISO.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -148,7 +280,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE MODIFICA EL ARTÍCULO 19 DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ, RESPECTO DEL RÉGIMEN TRIBUTARIO DE LAS INSTITUCIONES EDUCATIVAS PRIVADAS CON FINES DE LUCRO.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -159,7 +291,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30977, LEY DE PROMOCIÓN DE LA AMAZONÍA SOSTENIBLE, PARA FORTALECER LA INVERSIÓN SOSTENIBLE E INCLUSIVA EN LA AMAZONÍA.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -170,7 +302,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29338, LEY DE RECURSOS HÍDRICOS, PARA PROTEGER LAS CAPTACIONES DE AGUA PARA CONSUMO HUMANO EN LA AMAZONÍA.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -181,7 +313,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TUTORÍA Y ORIENTACIÓN EDUCATIVA MEDIANTE LA REGULACIÓN DE LA FUNCIÓN DEL PROMOTOR DE TUTORÍA Y ORIENTACIÓN EDUCATIVA EN LAS INSTITUCIONES EDUCATIVAS PÚBLICAS DE EDUCACIÓN BÁSICA.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -192,7 +324,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA PARA GARANTIZAR EL ADECUADO FUNCIONAMIENTO DE LAS UNIVERSIDADES ARTÍSTICAS Y LOS SERVICIOS EDUCATIVOS QUE BRINDAN.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -203,7 +335,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA PRESTACIÓN DE SERVICIOS DE ASISTENCIA SOCIAL Y COMUNITARIA MEDIANTE LA CESIÓN EN USO DE PREDIOS ESTATALES.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -214,7 +346,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL NUMERAL 57.5 DEL ARTÍCULO 57 Y EL ARTÍCULO 75, E INCORPORA EL ARTÍCULO 75-A Y UN PÁRRAFO FINAL EN EL ARTÍCULO 122 DE LA LEY 30220, LEY UNIVERSITARIA, PARA GARANTIZAR LA IMPARCIALIDAD DEL TRIBUNAL DE HONOR UNIVERSITARIO.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -225,7 +357,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL ARTÍCULO 47-A A LA LEY 30220, LEY UNIVERSITARIA, PARA ESTABLECER EL AFORO MÁXIMO DE ESTUDIANTES POR HORA EN LAS SESIONES SÍNCRONAS DE LOS CURSOS DE ESPECIALIDAD Y EL AFORO MÁXIMO DE ESTUDIANTES POR SECCIÓN EN LOS CURSOS DE INVESTIGACIÓN EN LAS MODALIDADES SEMIPRESENCIAL Y A DISTANCIA DE LAS UNIVERSIDADES PRIVADAS.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -236,7 +368,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE EL DERECHO A UNA LICENCIA SIN GOCE DE HABER DE UN AÑO, POR ÚNICA VEZ, A LOS TRABAJADORES DE LOS SECTORES PÚBLICO Y PRIVADO QUE CUMPLAN VEINTE AÑOS DE SERVICIOS CON EL MISMO EMPLEADOR.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -247,7 +379,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PERMITE EL PAGO DIFERIDO DEL DERECHO DE INCORPORACIÓN A LOS COLEGIOS PROFESIONALES.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -258,7 +390,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PRINCIPIO DE UNIVERSALISMO PROPORCIONAL EN SALUD INFANTIL Y MODIFICA LA LEY 26842, LEY GENERAL DE SALUD, PARA INCORPORAR LA PRESCRIPCIÓN SOCIAL AL ALTA HOSPITALARIA.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -269,7 +401,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA EL SERVICIO DE INTERMEDIACIÓN DIGITAL PARA EL TRANSPORTE TERRESTRE DE PERSONAS.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -291,7 +423,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA POLICIAL, LA SEGURIDAD JURÍDICA DE LAS INTERVENCIONES Y EL RESGUARDO AUDIOVISUAL MEDIANTE EL USO PROGRESIVO DE CÁMARAS CORPORALES EN LA POLICÍA NACIONAL DEL PERÚ ",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -302,7 +434,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL, EL CÓDIGO PROCESAL PENAL, EL CÓDIGO PENAL MILITAR POLICIAL Y LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO, PARA SANCIONAR CON CADENA PERPETUA A LOS MIEMBROS DE LAS FUERZAS ARMADAS Y DE LA POLICÍA NACIONAL DEL PERÚ QUE INTEGREN ORGANIZACIONES O BANDAS CRIMINALES O LES FACILITEN ARMAS, MUNICIONES Y EXPLOSIVOS, Y ESTABLECE MEDIDAS DE TRAZABILIDAD",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-21T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -313,7 +445,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, PARA FORTALECER LA REVOCACIÓN DEL CONSENTIMIENTO PUBLICITARIO, LA PROTECCIÓN DE LAS PERSONAS ADULTAS MAYORES E INSTITUIR EL RÉGIMEN DE EXCLUSIÓN VOLUNTARIA DE COMUNICACIONES COMERCIALES (MODO NO SPAM)",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-18T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -324,7 +456,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ELIMINA LA PARTICIPACIÓN ELECTORAL TERRITORIAL MÍNIMA COMO CAUSAL DE CANCELACIÓN DE LA INSCRIPCIÓN DE LOS PARTIDOS POLÍTICOS.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-18T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido Cívico Obras"
@@ -335,7 +467,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA DE GESTIÓN INTEGRADA DE LA MOVILIDAD EN CONURBACIONES INTERPROVINCIALES Y CORREDORES URBANO-REGIONALES.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-18T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido Cívico Obras"
@@ -346,7 +478,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA TITULACIÓN POR PARTE DE LOS GOBIERNOS REGIONALES A FAVOR DE LOS PEQUEÑOS AGRICULTORES.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-18T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -357,7 +489,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 39 DE LA LEY 26842, LEY GENERAL DE SALUD, PARA GARANTIZAR LA GESTIÓN DE OFICIO DE LA REFERENCIA Y LA CONTINUIDAD ASISTENCIAL DEL PACIENTE EN SITUACIÓN DE EMERGENCIA.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-18T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -368,7 +500,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 25009, LEY DE JUBILACIÓN DE TRABAJADORES MINEROS, PARA PRECISAR LA COBERTURA DEL RÉGIMEN ESPECIAL DE JUBILACIÓN DE LOS TRABAJADORES EXPUESTOS A RIESGOS EN LOS CENTROS DE PRODUCCIÓN MINERA, METALÚRGICOS Y SIDERÚRGICOS.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-18T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -379,7 +511,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 27506, “LEY DE CANON”, PARA PERMITIR LA UTILIZACIÓN DEL CANON EN LA MODALIDAD SERVICIOS POR IMPUESTOS DENTRO DEL MECANISMO DE OBRAS POR IMPUESTOS.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-18T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -390,7 +522,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL ÁREA CURRICULAR DE EDUCACIÓN CÍVICA EN LA EDUCACIÓN BÁSICA REGULAR.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-18T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido Cívico Obras"
@@ -401,7 +533,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29230 PARA AGILIZAR LOS PROCEDIMIENTOS DE OBRAS POR IMPUESTOS EN SITUACIONES DE EMERGENCIA Y PRECISAR LA GESTIÓN DE LOS SERVICIOS.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-17T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -577,7 +709,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30321, LEY QUE CREA EL FONDO DE CONTINGENCIA PARA REMEDIACIÓN AMBIENTAL.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-16T00:00:00.000-05:00",
     "proponente": "PODER EJECUTIVO",
     "bancada": ""
@@ -13172,7 +13304,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 261 Y 264 DEL CODIGO PROCESAL, INCORPORA REGLAS DE MOTIVACION EN DELITOS ESPECIALES, MODIFICA PLAZOS DE LA DETENCION PRELIMINAR",
-    "estado": "EN COMISIÓN",
+    "estado": "CON DICTAMEN",
     "fecha_presentacion": "2026-08-12T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido Cívico Obras"
