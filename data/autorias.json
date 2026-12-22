@@ -1,5 +1,1493 @@
 [
   {
+    "proyecto_ley": "01222-2026-2031-CD",
+    "persona": "Yataco Torrealva, José Ricardo",
+    "dni": null,
+    "congresista_id": 257,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01222-2026-2031-CD",
+    "persona": "Alvarón De la Cruz, Édgar Adrián",
+    "dni": null,
+    "congresista_id": 145,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01222-2026-2031-CD",
+    "persona": "Piñán Mamani, Víctor Eduardo",
+    "dni": null,
+    "congresista_id": 228,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01222-2026-2031-CD",
+    "persona": "Valqui Calderón, Demetrio Flavio",
+    "dni": null,
+    "congresista_id": 251,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01222-2026-2031-CD",
+    "persona": "Camargo Porta, Raúl Jesús",
+    "dni": null,
+    "congresista_id": 159,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01221-2026-2031-CD",
+    "persona": "Hirache Pizarro, Gloria Charito",
+    "dni": null,
+    "congresista_id": 190,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01221-2026-2031-CD",
+    "persona": "Quispe Candia, Luis Eliseo",
+    "dni": null,
+    "congresista_id": 233,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01221-2026-2031-CD",
+    "persona": "Benítez Barrionuevo, Jessica",
+    "dni": null,
+    "congresista_id": 152,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01221-2026-2031-CD",
+    "persona": "García Huby, Fernando Alberto",
+    "dni": null,
+    "congresista_id": 183,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01221-2026-2031-CD",
+    "persona": "Gonzales Polar, Édgar Dember",
+    "dni": null,
+    "congresista_id": 186,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01221-2026-2031-CD",
+    "persona": "Huaman Cornejo, Miguel Félix",
+    "dni": null,
+    "congresista_id": 193,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01220-2026-2031-CD",
+    "persona": "Isla Rojas, Azucena",
+    "dni": null,
+    "congresista_id": 195,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01220-2026-2031-CD",
+    "persona": "Zunini Yerren, Ernesto Alonzo",
+    "dni": null,
+    "congresista_id": 261,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01220-2026-2031-CD",
+    "persona": "Sulca Castillo, Pilar",
+    "dni": null,
+    "congresista_id": 244,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01220-2026-2031-CD",
+    "persona": "Guevara Ramírez, Jessica Roxana",
+    "dni": null,
+    "congresista_id": 187,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01220-2026-2031-CD",
+    "persona": "Cahuaza Mitivire, Oswar Elbis",
+    "dni": null,
+    "congresista_id": 158,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01220-2026-2031-CD",
+    "persona": "Aguirre Ramos, Marlon Alberto",
+    "dni": null,
+    "congresista_id": 142,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01220-2026-2031-CD",
+    "persona": "Condori Flores, Remigio",
+    "dni": null,
+    "congresista_id": 170,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01220-2026-2031-CD",
+    "persona": "Gonzales Delgado, Gabriel Robertino",
+    "dni": null,
+    "congresista_id": 185,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01220-2026-2031-CD",
+    "persona": "Villanueva Calderón, Juan Amílcar",
+    "dni": null,
+    "congresista_id": 255,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01219-2026-2031-CD",
+    "persona": "Camargo Porta, Raúl Jesús",
+    "dni": null,
+    "congresista_id": 159,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01219-2026-2031-CD",
+    "persona": "Peralta Jorpa, Máximo",
+    "dni": null,
+    "congresista_id": 224,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01219-2026-2031-CD",
+    "persona": "Cabrera Nieto, Juan César",
+    "dni": null,
+    "congresista_id": 157,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01219-2026-2031-CD",
+    "persona": "López Letona, Heber",
+    "dni": null,
+    "congresista_id": 201,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01219-2026-2031-CD",
+    "persona": "Alvarón De la Cruz, Édgar Adrián",
+    "dni": null,
+    "congresista_id": 145,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01219-2026-2031-CD",
+    "persona": "Hancco Hancco, Dina Irene",
+    "dni": null,
+    "congresista_id": 189,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01218-2026-2031-CD",
+    "persona": "Isla Rojas, Azucena",
+    "dni": null,
+    "congresista_id": 195,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01218-2026-2031-CD",
+    "persona": "Zunini Yerren, Ernesto Alonzo",
+    "dni": null,
+    "congresista_id": 261,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01218-2026-2031-CD",
+    "persona": "Sulca Castillo, Pilar",
+    "dni": null,
+    "congresista_id": 244,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01218-2026-2031-CD",
+    "persona": "Guevara Ramírez, Jessica Roxana",
+    "dni": null,
+    "congresista_id": 187,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01218-2026-2031-CD",
+    "persona": "Cahuaza Mitivire, Oswar Elbis",
+    "dni": null,
+    "congresista_id": 158,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01218-2026-2031-CD",
+    "persona": "Gonzales Delgado, Gabriel Robertino",
+    "dni": null,
+    "congresista_id": 185,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01218-2026-2031-CD",
+    "persona": "Condori Flores, Remigio",
+    "dni": null,
+    "congresista_id": 170,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01218-2026-2031-CD",
+    "persona": "Villanueva Calderón, Juan Amílcar",
+    "dni": null,
+    "congresista_id": 255,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01218-2026-2031-CD",
+    "persona": "Aguirre Ramos, Marlon Alberto",
+    "dni": null,
+    "congresista_id": 142,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01217-2026-2031-CD",
+    "persona": "Camargo Porta, Raúl Jesús",
+    "dni": null,
+    "congresista_id": 159,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01217-2026-2031-CD",
+    "persona": "Peralta Jorpa, Máximo",
+    "dni": null,
+    "congresista_id": 224,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01217-2026-2031-CD",
+    "persona": "Cabrera Nieto, Juan César",
+    "dni": null,
+    "congresista_id": 157,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01217-2026-2031-CD",
+    "persona": "Hancco Hancco, Dina Irene",
+    "dni": null,
+    "congresista_id": 189,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01217-2026-2031-CD",
+    "persona": "López Letona, Heber",
+    "dni": null,
+    "congresista_id": 201,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01217-2026-2031-CD",
+    "persona": "Alvarón De la Cruz, Édgar Adrián",
+    "dni": null,
+    "congresista_id": 145,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01216-2026-2031-CD",
+    "persona": "Alvarón De la Cruz, Édgar Adrián",
+    "dni": null,
+    "congresista_id": 145,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01216-2026-2031-CD",
+    "persona": "Albañil Carmona, Henry Antonio",
+    "dni": null,
+    "congresista_id": 144,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01216-2026-2031-CD",
+    "persona": "Valqui Calderón, Demetrio Flavio",
+    "dni": null,
+    "congresista_id": 251,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01216-2026-2031-CD",
+    "persona": "Medina Stein, Andrea Dayna",
+    "dni": null,
+    "congresista_id": 208,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01216-2026-2031-CD",
+    "persona": "Camargo Porta, Raúl Jesús",
+    "dni": null,
+    "congresista_id": 159,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01215-2026-2031-CD",
+    "persona": "Alvarón De la Cruz, Édgar Adrián",
+    "dni": null,
+    "congresista_id": 145,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01215-2026-2031-CD",
+    "persona": "Medina Stein, Andrea Dayna",
+    "dni": null,
+    "congresista_id": 208,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01215-2026-2031-CD",
+    "persona": "Valqui Calderón, Demetrio Flavio",
+    "dni": null,
+    "congresista_id": 251,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01215-2026-2031-CD",
+    "persona": "Camargo Porta, Raúl Jesús",
+    "dni": null,
+    "congresista_id": 159,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01215-2026-2031-CD",
+    "persona": "Albañil Carmona, Henry Antonio",
+    "dni": null,
+    "congresista_id": 144,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01214-2026-2031-CD",
+    "persona": "Segura Figueroa, Gustavo Alexander",
+    "dni": null,
+    "congresista_id": 240,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01214-2026-2031-CD",
+    "persona": "Rocha Gallegos, Roxana María",
+    "dni": null,
+    "congresista_id": 236,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01214-2026-2031-CD",
+    "persona": "Cipriani Thorne, Javier José María",
+    "dni": null,
+    "congresista_id": 167,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01214-2026-2031-CD",
+    "persona": "Yonz Nuñez, Mady Veronica",
+    "dni": null,
+    "congresista_id": 258,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01214-2026-2031-CD",
+    "persona": "Zeballos Aponte, Jorge Arturo",
+    "dni": null,
+    "congresista_id": 128,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01214-2026-2031-CD",
+    "persona": "Yalta Sotelo, Carlos Alberto",
+    "dni": null,
+    "congresista_id": 256,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01214-2026-2031-CD",
+    "persona": "Bravo Quispe, Aldo Antonio",
+    "dni": null,
+    "congresista_id": 155,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01214-2026-2031-CD",
+    "persona": "Baella Malca, José Isidro",
+    "dni": null,
+    "congresista_id": 151,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01214-2026-2031-CD",
+    "persona": "De Paz Lancho, Leo Miguel",
+    "dni": null,
+    "congresista_id": 171,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01213-2026-2031-CD",
+    "persona": "Segura Figueroa, Gustavo Alexander",
+    "dni": null,
+    "congresista_id": 240,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01213-2026-2031-CD",
+    "persona": "Cipriani Thorne, Javier José María",
+    "dni": null,
+    "congresista_id": 167,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01213-2026-2031-CD",
+    "persona": "De Paz Lancho, Leo Miguel",
+    "dni": null,
+    "congresista_id": 171,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01213-2026-2031-CD",
+    "persona": "Yalta Sotelo, Carlos Alberto",
+    "dni": null,
+    "congresista_id": 256,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01213-2026-2031-CD",
+    "persona": "Zeballos Aponte, Jorge Arturo",
+    "dni": null,
+    "congresista_id": 128,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01213-2026-2031-CD",
+    "persona": "Bravo Quispe, Aldo Antonio",
+    "dni": null,
+    "congresista_id": 155,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01213-2026-2031-CD",
+    "persona": "Yonz Nuñez, Mady Veronica",
+    "dni": null,
+    "congresista_id": 258,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01213-2026-2031-CD",
+    "persona": "Baella Malca, José Isidro",
+    "dni": null,
+    "congresista_id": 151,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01212-2026-2031-CD",
+    "persona": "Albañil Carmona, Henry Antonio",
+    "dni": null,
+    "congresista_id": 144,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01211-2026-2031-CD",
+    "persona": "Isla Rojas, Azucena",
+    "dni": null,
+    "congresista_id": 195,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01211-2026-2031-CD",
+    "persona": "Zunini Yerren, Ernesto Alonzo",
+    "dni": null,
+    "congresista_id": 261,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01211-2026-2031-CD",
+    "persona": "Poma Huamani, Haydee Celinda",
+    "dni": null,
+    "congresista_id": 230,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01211-2026-2031-CD",
+    "persona": "Paredes Navarro, Yenifer Noelia",
+    "dni": null,
+    "congresista_id": 220,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01211-2026-2031-CD",
+    "persona": "Márquez Huanca, Analí",
+    "dni": null,
+    "congresista_id": 205,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01211-2026-2031-CD",
+    "persona": "Fernández González, Svieta Valia",
+    "dni": null,
+    "congresista_id": 178,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01210-2026-2031-CD",
+    "persona": "Isla Rojas, Azucena",
+    "dni": null,
+    "congresista_id": 195,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01210-2026-2031-CD",
+    "persona": "Poma Huamani, Haydee Celinda",
+    "dni": null,
+    "congresista_id": 230,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01210-2026-2031-CD",
+    "persona": "Soto Ferrari, Luz Mérida",
+    "dni": null,
+    "congresista_id": 243,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01210-2026-2031-CD",
+    "persona": "Villanueva Calderón, Juan Amílcar",
+    "dni": null,
+    "congresista_id": 255,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01210-2026-2031-CD",
+    "persona": "Zunini Yerren, Ernesto Alonzo",
+    "dni": null,
+    "congresista_id": 261,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01210-2026-2031-CD",
+    "persona": "Paredes Navarro, Yenifer Noelia",
+    "dni": null,
+    "congresista_id": 220,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01210-2026-2031-CD",
+    "persona": "Márquez Huanca, Analí",
+    "dni": null,
+    "congresista_id": 205,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01210-2026-2031-CD",
+    "persona": "Palomino Casavilca, Catherin Norma",
+    "dni": null,
+    "congresista_id": 218,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01209-2026-2031-CD",
+    "persona": "Isla Rojas, Azucena",
+    "dni": null,
+    "congresista_id": 195,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01209-2026-2031-CD",
+    "persona": "Zunini Yerren, Ernesto Alonzo",
+    "dni": null,
+    "congresista_id": 261,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01209-2026-2031-CD",
+    "persona": "Poma Huamani, Haydee Celinda",
+    "dni": null,
+    "congresista_id": 230,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01209-2026-2031-CD",
+    "persona": "Paredes Navarro, Yenifer Noelia",
+    "dni": null,
+    "congresista_id": 220,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01209-2026-2031-CD",
+    "persona": "Villanueva Calderón, Juan Amílcar",
+    "dni": null,
+    "congresista_id": 255,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01209-2026-2031-CD",
+    "persona": "Palomino Casavilca, Catherin Norma",
+    "dni": null,
+    "congresista_id": 218,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01208-2026-2031-CD",
+    "persona": "Isla Rojas, Azucena",
+    "dni": null,
+    "congresista_id": 195,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01208-2026-2031-CD",
+    "persona": "Villanueva Calderón, Juan Amílcar",
+    "dni": null,
+    "congresista_id": 255,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01208-2026-2031-CD",
+    "persona": "Soto Ferrari, Luz Mérida",
+    "dni": null,
+    "congresista_id": 243,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01208-2026-2031-CD",
+    "persona": "Poma Huamani, Haydee Celinda",
+    "dni": null,
+    "congresista_id": 230,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01208-2026-2031-CD",
+    "persona": "Zunini Yerren, Ernesto Alonzo",
+    "dni": null,
+    "congresista_id": 261,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01208-2026-2031-CD",
+    "persona": "Palomino Casavilca, Catherin Norma",
+    "dni": null,
+    "congresista_id": 218,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01208-2026-2031-CD",
+    "persona": "Márquez Huanca, Analí",
+    "dni": null,
+    "congresista_id": 205,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01208-2026-2031-CD",
+    "persona": "Paredes Navarro, Yenifer Noelia",
+    "dni": null,
+    "congresista_id": 220,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01207-2026-2031-CD",
+    "persona": "Isla Rojas, Azucena",
+    "dni": null,
+    "congresista_id": 195,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01207-2026-2031-CD",
+    "persona": "Soto Ferrari, Luz Mérida",
+    "dni": null,
+    "congresista_id": 243,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01207-2026-2031-CD",
+    "persona": "Poma Huamani, Haydee Celinda",
+    "dni": null,
+    "congresista_id": 230,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01207-2026-2031-CD",
+    "persona": "Zunini Yerren, Ernesto Alonzo",
+    "dni": null,
+    "congresista_id": 261,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01207-2026-2031-CD",
+    "persona": "Paredes Navarro, Yenifer Noelia",
+    "dni": null,
+    "congresista_id": 220,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01207-2026-2031-CD",
+    "persona": "Márquez Huanca, Analí",
+    "dni": null,
+    "congresista_id": 205,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01206-2026-2031-CD",
+    "persona": "Isla Rojas, Azucena",
+    "dni": null,
+    "congresista_id": 195,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01206-2026-2031-CD",
+    "persona": "Zunini Yerren, Ernesto Alonzo",
+    "dni": null,
+    "congresista_id": 261,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01206-2026-2031-CD",
+    "persona": "Poma Huamani, Haydee Celinda",
+    "dni": null,
+    "congresista_id": 230,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01206-2026-2031-CD",
+    "persona": "Paredes Navarro, Yenifer Noelia",
+    "dni": null,
+    "congresista_id": 220,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01206-2026-2031-CD",
+    "persona": "Márquez Huanca, Analí",
+    "dni": null,
+    "congresista_id": 205,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01206-2026-2031-CD",
+    "persona": "Varas Seguin, Daniel Jefferson",
+    "dni": null,
+    "congresista_id": 253,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01205-2026-2031-CD",
+    "persona": "Figari Mendoza, Pier Paolo",
+    "dni": null,
+    "congresista_id": 180,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01205-2026-2031-CD",
+    "persona": "Beteta Rubín, Karina Juliza",
+    "dni": null,
+    "congresista_id": 153,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01205-2026-2031-CD",
+    "persona": "Yuffra Lugo, Ana Luisa",
+    "dni": null,
+    "congresista_id": 259,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01205-2026-2031-CD",
+    "persona": "Paucara Paxi, Carmela",
+    "dni": null,
+    "congresista_id": 222,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01205-2026-2031-CD",
+    "persona": "Ticlla Rafael, Segundo Senovio",
+    "dni": null,
+    "congresista_id": 247,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01205-2026-2031-CD",
+    "persona": "Salas Rivera, Alexander",
+    "dni": null,
+    "congresista_id": 237,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01205-2026-2031-CD",
+    "persona": "Muñoz Yurivilca, Kim Tami",
+    "dni": null,
+    "congresista_id": 214,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01205-2026-2031-CD",
+    "persona": "Pacheco Quispe, Marco Antonio",
+    "dni": null,
+    "congresista_id": 216,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01205-2026-2031-CD",
+    "persona": "Infantes Castañeda, Mery Eliana",
+    "dni": null,
+    "congresista_id": 59,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01204-2026-2031-CD",
+    "persona": "Bazán Calderón, Diego Alonso Fernando",
+    "dni": null,
+    "congresista_id": 16,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01204-2026-2031-CD",
+    "persona": "Martínez Paitan, Paola Isabel",
+    "dni": null,
+    "congresista_id": 206,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01204-2026-2031-CD",
+    "persona": "Yonz Nuñez, Mady Veronica",
+    "dni": null,
+    "congresista_id": 258,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01204-2026-2031-CD",
+    "persona": "Cipriani Thorne, Javier José María",
+    "dni": null,
+    "congresista_id": 167,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01204-2026-2031-CD",
+    "persona": "De Paz Lancho, Leo Miguel",
+    "dni": null,
+    "congresista_id": 171,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01204-2026-2031-CD",
+    "persona": "Chang Apuy, Félix See Hung",
+    "dni": null,
+    "congresista_id": 165,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01203-2026-2031-CD",
+    "persona": "Villanueva Calderón, Juan Amílcar",
+    "dni": null,
+    "congresista_id": 255,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01203-2026-2031-CD",
+    "persona": "Jibaja Ramos, Luis Ángel",
+    "dni": null,
+    "congresista_id": 196,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01203-2026-2031-CD",
+    "persona": "Guevara Ramírez, Jessica Roxana",
+    "dni": null,
+    "congresista_id": 187,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01203-2026-2031-CD",
+    "persona": "Isla Rojas, Azucena",
+    "dni": null,
+    "congresista_id": 195,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01203-2026-2031-CD",
+    "persona": "Holguín Aguirre, James Arturo",
+    "dni": null,
+    "congresista_id": 191,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01203-2026-2031-CD",
+    "persona": "Gonzales Delgado, Gabriel Robertino",
+    "dni": null,
+    "congresista_id": 185,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01203-2026-2031-CD",
+    "persona": "Manay Pillaca, Alejandro José",
+    "dni": null,
+    "congresista_id": 202,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01202-2026-2031-CD",
+    "persona": "Villanueva Calderón, Juan Amílcar",
+    "dni": null,
+    "congresista_id": 255,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01202-2026-2031-CD",
+    "persona": "Zunini Yerren, Ernesto Alonzo",
+    "dni": null,
+    "congresista_id": 261,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01202-2026-2031-CD",
+    "persona": "Gonzales Delgado, Gabriel Robertino",
+    "dni": null,
+    "congresista_id": 185,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01202-2026-2031-CD",
+    "persona": "Guevara Ramírez, Jessica Roxana",
+    "dni": null,
+    "congresista_id": 187,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01202-2026-2031-CD",
+    "persona": "Manay Pillaca, Alejandro José",
+    "dni": null,
+    "congresista_id": 202,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01202-2026-2031-CD",
+    "persona": "Holguín Aguirre, James Arturo",
+    "dni": null,
+    "congresista_id": 191,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01202-2026-2031-CD",
+    "persona": "Jibaja Ramos, Luis Ángel",
+    "dni": null,
+    "congresista_id": 196,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01202-2026-2031-CD",
+    "persona": "Isla Rojas, Azucena",
+    "dni": null,
+    "congresista_id": 195,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01201-2026-2031-CD",
+    "persona": "Villanueva Calderón, Juan Amílcar",
+    "dni": null,
+    "congresista_id": 255,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01201-2026-2031-CD",
+    "persona": "Gonzales Delgado, Gabriel Robertino",
+    "dni": null,
+    "congresista_id": 185,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01201-2026-2031-CD",
+    "persona": "Manay Pillaca, Alejandro José",
+    "dni": null,
+    "congresista_id": 202,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01201-2026-2031-CD",
+    "persona": "Jibaja Ramos, Luis Ángel",
+    "dni": null,
+    "congresista_id": 196,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01201-2026-2031-CD",
+    "persona": "Zunini Yerren, Ernesto Alonzo",
+    "dni": null,
+    "congresista_id": 261,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01201-2026-2031-CD",
+    "persona": "Guevara Ramírez, Jessica Roxana",
+    "dni": null,
+    "congresista_id": 187,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01201-2026-2031-CD",
+    "persona": "Holguín Aguirre, James Arturo",
+    "dni": null,
+    "congresista_id": 191,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01201-2026-2031-CD",
+    "persona": "Isla Rojas, Azucena",
+    "dni": null,
+    "congresista_id": 195,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01200-2026-2031-CD",
+    "persona": "Villanueva Calderón, Juan Amílcar",
+    "dni": null,
+    "congresista_id": 255,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01200-2026-2031-CD",
+    "persona": "Gonzales Delgado, Gabriel Robertino",
+    "dni": null,
+    "congresista_id": 185,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01200-2026-2031-CD",
+    "persona": "Guevara Ramírez, Jessica Roxana",
+    "dni": null,
+    "congresista_id": 187,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01200-2026-2031-CD",
+    "persona": "Manay Pillaca, Alejandro José",
+    "dni": null,
+    "congresista_id": 202,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01200-2026-2031-CD",
+    "persona": "Holguín Aguirre, James Arturo",
+    "dni": null,
+    "congresista_id": 191,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01200-2026-2031-CD",
+    "persona": "Jibaja Ramos, Luis Ángel",
+    "dni": null,
+    "congresista_id": 196,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01200-2026-2031-CD",
+    "persona": "Isla Rojas, Azucena",
+    "dni": null,
+    "congresista_id": 195,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01199-2026-2031-CD",
+    "persona": "De Paz Lancho, Leo Miguel",
+    "dni": null,
+    "congresista_id": 171,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01199-2026-2031-CD",
+    "persona": "Yonz Nuñez, Mady Veronica",
+    "dni": null,
+    "congresista_id": 258,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01199-2026-2031-CD",
+    "persona": "Segura Figueroa, Gustavo Alexander",
+    "dni": null,
+    "congresista_id": 240,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01199-2026-2031-CD",
+    "persona": "Rocha Gallegos, Roxana María",
+    "dni": null,
+    "congresista_id": 236,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01199-2026-2031-CD",
+    "persona": "Aranda Vásquez, Christian",
+    "dni": null,
+    "congresista_id": 148,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01198-2026-2031-CD",
+    "persona": "Lavado Valdivia, Marino Teófilo",
+    "dni": null,
+    "congresista_id": 198,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01198-2026-2031-CD",
+    "persona": "Zunini Yerren, Ernesto Alonzo",
+    "dni": null,
+    "congresista_id": 261,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01198-2026-2031-CD",
+    "persona": "Palomino Casavilca, Catherin Norma",
+    "dni": null,
+    "congresista_id": 218,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01198-2026-2031-CD",
+    "persona": "Márquez Huanca, Analí",
+    "dni": null,
+    "congresista_id": 205,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01198-2026-2031-CD",
+    "persona": "Gonzales Delgado, Gabriel Robertino",
+    "dni": null,
+    "congresista_id": 185,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01198-2026-2031-CD",
+    "persona": "Varas Seguin, Daniel Jefferson",
+    "dni": null,
+    "congresista_id": 253,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01196-2026-2031-CD",
+    "persona": "Pacheco Quispe, Marco Antonio",
+    "dni": null,
+    "congresista_id": 216,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01196-2026-2031-CD",
+    "persona": "Leiva Baylón, Leticia Maruja",
+    "dni": null,
+    "congresista_id": 199,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01196-2026-2031-CD",
+    "persona": "Paucara Paxi, Carmela",
+    "dni": null,
+    "congresista_id": 222,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01196-2026-2031-CD",
+    "persona": "Barbarán Reyes, Rosangella Andrea",
+    "dni": null,
+    "congresista_id": 15,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01196-2026-2031-CD",
+    "persona": "Gamarra Pita, Luzmila María del Carmen",
+    "dni": null,
+    "congresista_id": 182,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01196-2026-2031-CD",
+    "persona": "Beteta Rubín, Karina Juliza",
+    "dni": null,
+    "congresista_id": 153,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01196-2026-2031-CD",
+    "persona": "Salas Rivera, Alexander",
+    "dni": null,
+    "congresista_id": 237,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01196-2026-2031-CD",
+    "persona": "Andrade Salguero de Alvarez, Gladys Griselda",
+    "dni": null,
+    "congresista_id": 147,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01196-2026-2031-CD",
+    "persona": "Quezada Castro, Geanmarco Antonio",
+    "dni": null,
+    "congresista_id": 232,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01196-2026-2031-CD",
+    "persona": "Columbus Murata, Diethell",
+    "dni": null,
+    "congresista_id": 169,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01196-2026-2031-CD",
+    "persona": "Figari Mendoza, Pier Paolo",
+    "dni": null,
+    "congresista_id": 180,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01195-2026-2031-CD",
+    "persona": "Pacheco Quispe, Marco Antonio",
+    "dni": null,
+    "congresista_id": 216,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01195-2026-2031-CD",
+    "persona": "Leiva Baylón, Leticia Maruja",
+    "dni": null,
+    "congresista_id": 199,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01195-2026-2031-CD",
+    "persona": "Paucara Paxi, Carmela",
+    "dni": null,
+    "congresista_id": 222,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01195-2026-2031-CD",
+    "persona": "Barbarán Reyes, Rosangella Andrea",
+    "dni": null,
+    "congresista_id": 15,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01195-2026-2031-CD",
+    "persona": "Beteta Rubín, Karina Juliza",
+    "dni": null,
+    "congresista_id": 153,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01195-2026-2031-CD",
+    "persona": "Gamarra Pita, Luzmila María del Carmen",
+    "dni": null,
+    "congresista_id": 182,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01195-2026-2031-CD",
+    "persona": "Salas Rivera, Alexander",
+    "dni": null,
+    "congresista_id": 237,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01195-2026-2031-CD",
+    "persona": "Andrade Salguero de Alvarez, Gladys Griselda",
+    "dni": null,
+    "congresista_id": 147,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01195-2026-2031-CD",
+    "persona": "Quezada Castro, Geanmarco Antonio",
+    "dni": null,
+    "congresista_id": 232,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01195-2026-2031-CD",
+    "persona": "Columbus Murata, Diethell",
+    "dni": null,
+    "congresista_id": 169,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
     "proyecto_ley": "01194-2026-2031-CD",
     "persona": "Bobadilla Galindo, Ángel Bruno",
     "dni": null,
@@ -7260,14 +8748,6 @@
     "persona": "Chipana Condori, Graciela",
     "dni": null,
     "congresista_id": 166,
-    "sexo": null,
-    "rol": "coautor"
-  },
-  {
-    "proyecto_ley": "01058-2026-2031-CD",
-    "persona": "Palomino Pacheco, Amalia Emilia",
-    "dni": null,
-    "congresista_id": 219,
     "sexo": null,
     "rol": "coautor"
   },
