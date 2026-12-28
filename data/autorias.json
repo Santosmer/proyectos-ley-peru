@@ -1,5 +1,189 @@
 [
   {
+    "proyecto_ley": "01244-2026-2031-CD",
+    "persona": "Yalta Sotelo, Carlos Alberto",
+    "dni": null,
+    "congresista_id": 256,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01244-2026-2031-CD",
+    "persona": "Rocha Gallegos, Roxana María",
+    "dni": null,
+    "congresista_id": 236,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01244-2026-2031-CD",
+    "persona": "Yonz Nuñez, Mady Veronica",
+    "dni": null,
+    "congresista_id": 258,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01244-2026-2031-CD",
+    "persona": "Aranda Vásquez, Christian",
+    "dni": null,
+    "congresista_id": 148,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01244-2026-2031-CD",
+    "persona": "Baella Malca, José Isidro",
+    "dni": null,
+    "congresista_id": 151,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01244-2026-2031-CD",
+    "persona": "Bravo Quispe, Aldo Antonio",
+    "dni": null,
+    "congresista_id": 155,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01244-2026-2031-CD",
+    "persona": "Martínez Paitan, Paola Isabel",
+    "dni": null,
+    "congresista_id": 206,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01243-2026-2031-CD",
+    "persona": "Zegarra Sánchez, Carlos Alberto",
+    "dni": null,
+    "congresista_id": 260,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01243-2026-2031-CD",
+    "persona": "Salas Rivera, Alexander",
+    "dni": null,
+    "congresista_id": 237,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01243-2026-2031-CD",
+    "persona": "Trujillo Zegarra, Gilmer",
+    "dni": null,
+    "congresista_id": 249,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01243-2026-2031-CD",
+    "persona": "Barbarán Reyes, Rosangella Andrea",
+    "dni": null,
+    "congresista_id": 15,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01243-2026-2031-CD",
+    "persona": "Takayama Jiménez, Liliana Milagros",
+    "dni": null,
+    "congresista_id": 245,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01243-2026-2031-CD",
+    "persona": "Navas Sánchez, Jessica Lizbeth",
+    "dni": null,
+    "congresista_id": 215,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01242-2026-2031-CD",
+    "persona": "Alvarón De la Cruz, Édgar Adrián",
+    "dni": null,
+    "congresista_id": 145,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01242-2026-2031-CD",
+    "persona": "Camargo Porta, Raúl Jesús",
+    "dni": null,
+    "congresista_id": 159,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01242-2026-2031-CD",
+    "persona": "Albañil Carmona, Henry Antonio",
+    "dni": null,
+    "congresista_id": 144,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01242-2026-2031-CD",
+    "persona": "Yataco Torrealva, José Ricardo",
+    "dni": null,
+    "congresista_id": 257,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01242-2026-2031-CD",
+    "persona": "Piñán Mamani, Víctor Eduardo",
+    "dni": null,
+    "congresista_id": 228,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01241-2026-2031-CD",
+    "persona": "Alvarón De la Cruz, Édgar Adrián",
+    "dni": null,
+    "congresista_id": 145,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01241-2026-2031-CD",
+    "persona": "Camargo Porta, Raúl Jesús",
+    "dni": null,
+    "congresista_id": 159,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01241-2026-2031-CD",
+    "persona": "Albañil Carmona, Henry Antonio",
+    "dni": null,
+    "congresista_id": 144,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01241-2026-2031-CD",
+    "persona": "Yataco Torrealva, José Ricardo",
+    "dni": null,
+    "congresista_id": 257,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01241-2026-2031-CD",
+    "persona": "Piñán Mamani, Víctor Eduardo",
+    "dni": null,
+    "congresista_id": 228,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
     "proyecto_ley": "01240-2026-2031-CD",
     "persona": "Eusebio Padilla, Arturo César",
     "dni": null,

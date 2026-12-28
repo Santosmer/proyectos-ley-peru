@@ -1,5 +1,49 @@
 [
   {
+    "proyecto_ley": "01244-2026-2031-CD",
+    "ply_num": 1244,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LAS FACULTADES DE LA UNIDAD DE INTELIGENCIA FINANCIERA DEL PERÚ Y LA COORDINACIÓN DEL SISTEMA DE PREVENCIÓN DEL LAVADO DE ACTIVOS Y DEL FINANCIAMIENTO DEL TERRORISMO.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-28T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01243-2026-2031-CD",
+    "ply_num": 1243,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, PARA FORTALECER LOS SEMILLEROS DEPORTIVOS.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-28T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Fuerza Popular"
+  },
+  {
+    "proyecto_ley": "01242-2026-2031-CD",
+    "ply_num": 1242,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA EL CONSEJO DE ADMINISTRACIÓN DE RECURSOS PARA LA CAPACITACIÓN EN MINERÍA – CAREMIN ",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-28T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido Cívico Obras"
+  },
+  {
+    "proyecto_ley": "01241-2026-2031-CD",
+    "ply_num": 1241,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA PARTICIPACIÓN DE PROFESIONALES COMPETENTES EN LAS OBRAS DE AGUA POTABLE Y SANEAMIENTO RURAL",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-28T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido Cívico Obras"
+  },
+  {
     "proyecto_ley": "01240-2026-2031-CD",
     "ply_num": 1240,
     "periodo": 2026,
