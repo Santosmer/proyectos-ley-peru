@@ -1,5 +1,71 @@
 [
   {
+    "proyecto_ley": "01269-2026-2031-CD",
+    "ply_num": 1269,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 27 DE LA LEY N° 28044, LEY GENERAL DE EDUCACIÓN, CON LA FINALIDAD DE PROMOVER EL ACCESO A RECURSOS EDUCATIVOS VIRTUALES PARA EL APRENDIZAJE DE IDIOMAS A LOS PERUANOS RESIDENTES EN EL EXTERIOR.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-29T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Fuerza Popular"
+  },
+  {
+    "proyecto_ley": "01268-2026-2031-CD",
+    "ply_num": 1268,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE CAMPAÑAS INFORMATIVAS Y DE EDUCACIÓN FINANCIERA SOBRE INVERSIONES PARA LOS PERUANOS RESIDENTES EN EL EXTERIOR.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-29T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Fuerza Popular"
+  },
+  {
+    "proyecto_ley": "01267-2026-2031-CD",
+    "ply_num": 1267,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA DE LOS BENEFICIARIOS FINALES Y DE LAS SUBCONTRATACIONES EN LA CONTRATACIÓN PÚBLICA.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-29T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01266-2026-2031-CD",
+    "ply_num": 1266,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1302, DECRETO LEGISLATIVO QUE OPTIMIZA EL INTERCAMBIO PRESTACIONAL EN SALUD EN EL SECTOR PÚBLICO, Y EL DECRETO LEGISLATIVO 1163, DECRETO LEGISLATIVO QUE APRUEBA DISPOSICIONES PARA EL FORTALECIMIENTO DEL SEGURO INTEGRAL DE SALUD, PARA GARANTIZAR LA CONTINUIDAD DE LA ATENCIÓN DURANTE EMERGENCIAS DECLARADAS.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-29T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Renovación Popular"
+  },
+  {
+    "proyecto_ley": "01265-2026-2031-CD",
+    "ply_num": 1265,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 31917, LEY DE TRANSPORTE PÚBLICO DE PERSONAS EN VEHÍCULOS AUTOMOTORES MENORES, CATEGORÍA VEHICULAR L5, PARA PRECISAR LOS ALCANCES DEL RÉGIMEN DE GESTIÓN COMÚN.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-29T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Fuerza Popular"
+  },
+  {
+    "proyecto_ley": "01264-2026-2031-CD",
+    "ply_num": 1264,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30897, LEY DE PROMOCIÓN DE LA INVERSIÓN Y DESARROLLO DEL DEPARTAMENTO DE LORETO.",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-29T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Fuerza Popular"
+  },
+  {
     "proyecto_ley": "01263-2026-2031-CD",
     "ply_num": 1263,
     "periodo": 2026,
@@ -115,7 +181,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE DESIGNA AL MINISTERIO DE DEFENSA COMO AUTORIDAD AERONÁUTICA DE LA AVIACIÓN DE ESTADO DEL PERÚ, EJERCIDO POR LA DIRECCIÓN GENERAL DE AVIACIÓN DE ESTADO DE LA FUERZA AÉREA DEL PERÚ, QUE ES LA INSTITUCIÓN COORDINADORA ANTE LA DIRECCIÓN GENERAL DE AERONÁUTICA CIVIL",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-28T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido del Buen Gobierno"
@@ -126,7 +192,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE MODIFICA EL ARTICULO 179 DE LA CONSTITUCIÓN Política DEL PERÚ, RESPECTO A LA ELECCIÓN DEL REPRESENTANTE DE LOS COLEGIOS DE ABOGADOS ANTE EL JURADO NACIONAL DE ELECCIONES.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-28T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido del Buen Gobierno"
@@ -137,7 +203,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 23284, LEY QUE ESTABLECE QUE LOS SERVIDORES PÚBLICOS, CUYOS CÓNYUGES RESIDAN EN LUGAR DISTINTO, TENDRÁN PRIORIDAD EN SU TRASLADO POR REASIGNACIÓN O CAMBIO DE COLOCACIÓN AL LUGAR DE RESIDENCIA DE ÉSTOS, PARA INCLUIR A LOS CONVIVIENTES Y A LOS HIJOS EN LA PRIORIDAD DE TRASLADO DE SERVIDORES PÚBLICOS POR UNIDAD FAMILIAR",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-28T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -148,7 +214,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA LA ELECCIÓN DEL PRESIDENTE DEL PODER JUDICIAL POR LOS JUECES TITULARES A NIVEL NACIONAL",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-28T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido del Buen Gobierno"
@@ -159,7 +225,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29837, LEY QUE CREA EL PROGRAMA NACIONAL DE BECAS Y CRÉDITO EDUCATIVO, A FIN DE INCORPORAR A LAS ESCUELAS DE LA DIRECCIÓN DE EDUCACIÓN Y DOCTRINA DE LA POLICÍA NACIONAL DEL PERÚ Y A LAS ESCUELAS E INSTITUTOS DE FORMACIÓN PROFESIONAL DE LAS FUERZAS ARMADAS.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-28T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -170,7 +236,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FOMENTA Y REGULA LA COLABORACIÓN DE LOS GOBIERNOS REGIONALES Y LOCALES A FAVOR DE LAS FUERZAS ARMADAS PARA EL FORTALECIMIENTO DE LA CAPACIDAD OPERATIVA, LA DEFENSA NACIONAL, LA SEGURIDAD Y LA ATENCIÓN DE EMERGENCIAS",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-28T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -181,7 +247,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CONTINÚA EL PROCESO DE CONSOLIDACIÓN DEL ESPECTRO NORMATIVO PERUANO Y EXCLUYE NORMAS DEL ORDENAMIENTO JURÍDICO",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-28T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -192,7 +258,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO DE URGENCIA N° 002-2020 PARA ESTABLECER UN PLAZO EXCEPCIONAL Y CONDICIONADO DE ADECUACIÓN PROFESIONAL DE DOCENTES DE INSTITUCIONES EDUCATIVAS PRIVADAS DE EDUCACIÓN BÁSICA.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-28T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Ahora Nación"
@@ -214,7 +280,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LAS FACULTADES DE LA UNIDAD DE INTELIGENCIA FINANCIERA DEL PERÚ Y LA COORDINACIÓN DEL SISTEMA DE PREVENCIÓN DEL LAVADO DE ACTIVOS Y DEL FINANCIAMIENTO DEL TERRORISMO.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-28T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -225,7 +291,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, PARA FORTALECER LOS SEMILLEROS DEPORTIVOS.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-28T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -236,7 +302,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA EL CONSEJO DE ADMINISTRACIÓN DE RECURSOS PARA LA CAPACITACIÓN EN MINERÍA – CAREMIN ",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-28T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido Cívico Obras"
@@ -247,7 +313,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA PARTICIPACIÓN DE PROFESIONALES COMPETENTES EN LAS OBRAS DE AGUA POTABLE Y SANEAMIENTO RURAL",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-28T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido Cívico Obras"
@@ -258,7 +324,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE Y PROTEGE A LAS PERSONAS CUIDADORAS FAMILIARES NO REMUNERADAS.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-23T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido Cívico Obras"
@@ -269,7 +335,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE ESTILOS DE VIDAS SALUDABLES Y LA REDUCCIÓN DEL CONSUMO EXCESIVO DE SODIO PARA PREVENIR LA HIPERTENSIÓN ARTERIAL Y CONTRIBUIR A REDUCIR EL RIESGO DE ENFERMEDADES CARDIOVASCULARES, CEREBROVASCULARES Y RENALES CRÓNICAS, ASÍ COMO LA MORTALIDAD CARDIOVASCULAR.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-23T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido del Buen Gobierno"
@@ -280,7 +346,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL ARTÍCULO 78-A EN LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA ACREDITAR AL ACOMPAÑANTE INDISPENSABLE EN EL CARNÉ DEL CONADIS Y EXTENDERLE LOS BENEFICIOS DE LA PERSONA CON DISCAPACIDAD",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-23T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -291,7 +357,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA OBLIGATORIEDAD PROGRESIVA DEL TELEPEAJE INTEROPERABLE EN VÍAS URBANAS",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-23T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Fuerza Popular"
@@ -302,7 +368,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, PARA ESTABLECER LA SELECCIÓN POR CONCURSO PÚBLICO DE MÉRITOS Y LA PERMANENCIA EN EL CARGO DE LOS DIRECTORES REGIONALES SECTORIALES.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-23T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Renovación Popular"
@@ -313,7 +379,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA PROGRESIVAMENTE A LOS TRABAJADORES DE LA OFICINA NACIONAL DE PROCESOS ELECTORALES (ONPE) CONTRATADOS A PLAZO INDETERMINADO BAJO EL DECRETO LEGISLATIVO 1057 AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-23T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -324,7 +390,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA PROGRESIVAMENTE AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728 A LOS TRABAJADORES DEL JURADO NACIONAL DE ELECCIONES (JNE) CONTRATADOS A PLAZO INDETERMINADO BAJO EL DECRETO LEGISLATIVO 1057.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-22T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Juntos por el Perú"
@@ -335,7 +401,7 @@
     "periodo": 2026,
     "camara": "D",
     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA INTERVENCIÓN DEL AMICUS CURIAE Y PROMUEVE LA PARTICIPACIÓN DE LAS CLÍNICAS Y CONSULTORIOS JURÍDICOS EN LOS PROCESOS CONSTITUCIONALES Y JUDICIALES, Y EN LOS PROCEDIMIENTOS ADMINISTRATIVOS.",
-    "estado": "PRESENTADO",
+    "estado": "EN COMISIÓN",
     "fecha_presentacion": "2026-12-22T00:00:00.000-05:00",
     "proponente": "Cámara de Diputados",
     "bancada": "Partido del Buen Gobierno"
