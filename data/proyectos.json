@@ -1,5 +1,49 @@
 [
   {
+    "proyecto_ley": "01295-2026-2031-CD",
+    "ply_num": 1295,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE EL VALOR CULTURAL DEL PALLAQUEO TRADICIONAL Y ESTABLECE MEDIDAS DE SALVAGUARDA CULTURAL, ORGANIZATIVA Y DE INCLUSIÓN SOCIOECONÓMICA PARA LAS PERSONAS PALLAQUERAS DEL PERÚ",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-30T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido del Buen Gobierno"
+  },
+  {
+    "proyecto_ley": "01294-2026-2031-CD",
+    "ply_num": 1294,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA SEGURIDAD Y RESILIENCIA DE LA INFRAESTRUCTURA Y SERVICIOS DE TRANSPORTES ANTE RIESGOS DE DESASTRES NATURALES POR EFECTO DEL CAMBIO CLIMÁTICO",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-30T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido del Buen Gobierno"
+  },
+  {
+    "proyecto_ley": "01293-2026-2031-CD",
+    "ply_num": 1293,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA LA CONTINUIDAD LABORAL Y LA PROTECCIÓN INTEGRAL DE LOS SERVIDORES CON DIAGNÓSTICO ONCOLÓGICO EN EL RÉGIMEN ESPECIAL DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS (CAS)",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-30T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Partido del Buen Gobierno"
+  },
+  {
+    "proyecto_ley": "01292-2026-2031-CD",
+    "ply_num": 1292,
+    "periodo": 2026,
+    "camara": "D",
+    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO, PARA FORTALECER LA PERSECUCIÓN PENAL DE LAS ORGANIZACIONES CRIMINALES",
+    "estado": "PRESENTADO",
+    "fecha_presentacion": "2026-12-30T00:00:00.000-05:00",
+    "proponente": "Cámara de Diputados",
+    "bancada": "Ahora Nación"
+  },
+  {
     "proyecto_ley": "01291-2026-2031-CD",
     "ply_num": 1291,
     "periodo": 2026,

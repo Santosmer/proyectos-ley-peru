@@ -1,5 +1,205 @@
 [
   {
+    "proyecto_ley": "01295-2026-2031-CD",
+    "persona": "Santana Vera, Milagros Karina",
+    "dni": null,
+    "congresista_id": 239,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01295-2026-2031-CD",
+    "persona": "Benítez Barrionuevo, Jessica",
+    "dni": null,
+    "congresista_id": 152,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01295-2026-2031-CD",
+    "persona": "Fernandez Nina, Nery Rodolfo",
+    "dni": null,
+    "congresista_id": 179,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01295-2026-2031-CD",
+    "persona": "Quispe Candia, Luis Eliseo",
+    "dni": null,
+    "congresista_id": 233,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01295-2026-2031-CD",
+    "persona": "Molina Soto, Nathaly Milagros",
+    "dni": null,
+    "congresista_id": 212,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01295-2026-2031-CD",
+    "persona": "Espinoza Huillca, Edwin",
+    "dni": null,
+    "congresista_id": 175,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01295-2026-2031-CD",
+    "persona": "Castrejon Fernandez, Segundo Juan",
+    "dni": null,
+    "congresista_id": 160,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01294-2026-2031-CD",
+    "persona": "Quispe Candia, Luis Eliseo",
+    "dni": null,
+    "congresista_id": 233,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01294-2026-2031-CD",
+    "persona": "Fernandez Nina, Nery Rodolfo",
+    "dni": null,
+    "congresista_id": 179,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01294-2026-2031-CD",
+    "persona": "Benítez Barrionuevo, Jessica",
+    "dni": null,
+    "congresista_id": 152,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01294-2026-2031-CD",
+    "persona": "Santana Vera, Milagros Karina",
+    "dni": null,
+    "congresista_id": 239,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01294-2026-2031-CD",
+    "persona": "Molina Soto, Nathaly Milagros",
+    "dni": null,
+    "congresista_id": 212,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01294-2026-2031-CD",
+    "persona": "Reto Otero, Oscar de Jesús",
+    "dni": null,
+    "congresista_id": 235,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01293-2026-2031-CD",
+    "persona": "Santana Vera, Milagros Karina",
+    "dni": null,
+    "congresista_id": 239,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01293-2026-2031-CD",
+    "persona": "Quispe Candia, Luis Eliseo",
+    "dni": null,
+    "congresista_id": 233,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01293-2026-2031-CD",
+    "persona": "Benítez Barrionuevo, Jessica",
+    "dni": null,
+    "congresista_id": 152,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01293-2026-2031-CD",
+    "persona": "Fernandez Nina, Nery Rodolfo",
+    "dni": null,
+    "congresista_id": 179,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01293-2026-2031-CD",
+    "persona": "Molina Soto, Nathaly Milagros",
+    "dni": null,
+    "congresista_id": 212,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01293-2026-2031-CD",
+    "persona": "Espinoza Huillca, Edwin",
+    "dni": null,
+    "congresista_id": 175,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01293-2026-2031-CD",
+    "persona": "Castrejon Fernandez, Segundo Juan",
+    "dni": null,
+    "congresista_id": 160,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01292-2026-2031-CD",
+    "persona": "Colchado Huamani, Harvey Julio",
+    "dni": null,
+    "congresista_id": 168,
+    "sexo": null,
+    "rol": "autor_principal"
+  },
+  {
+    "proyecto_ley": "01292-2026-2031-CD",
+    "persona": "Meneses Crispin, Ángel Renato",
+    "dni": null,
+    "congresista_id": 210,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01292-2026-2031-CD",
+    "persona": "Manrique Olivera, Bernardino Jair",
+    "dni": null,
+    "congresista_id": 203,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01292-2026-2031-CD",
+    "persona": "Buitrón Martínez, Freshman",
+    "dni": null,
+    "congresista_id": 156,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
+    "proyecto_ley": "01292-2026-2031-CD",
+    "persona": "Marcelo Salazar, José Miguel",
+    "dni": null,
+    "congresista_id": 204,
+    "sexo": null,
+    "rol": "coautor"
+  },
+  {
     "proyecto_ley": "01291-2026-2031-CD",
     "persona": "Colchado Huamani, Harvey Julio",
     "dni": null,
